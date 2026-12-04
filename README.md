@@ -92,7 +92,13 @@ licensed separately:
 
 - **Source code** (e.g. `*.py`, `*.php`, `*.js`, `*.sh`) is licensed under the
   **GNU General Public License v3.0** — see [`licenses/GPL-3.0.txt`](licenses/GPL-3.0.txt).
-- **Dictionary and data files** are licensed under **Creative Commons
-  Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0)** — see
-  [`LICENSE`](LICENSE).
+- **Documentation and other original material** are licensed under
+  **Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0)** —
+  see [`LICENSE`](LICENSE).
+- **Dictionary data** (the SLP1 and Devanagari conversions under `slp1/` and
+  `v02/`) is **not** licensed by this repository: each dictionary's license,
+  attribution and citation terms are stated in its own header file in
+  [`csl-orig`](https://github.com/sanskrit-lexicon/csl-orig), at
+  `v02/<code>/<code>header.xml`. Those terms vary from dictionary to dictionary
+  and may change.
 
