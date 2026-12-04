@@ -1458,7 +1458,7 @@ parallelism of the later disease, {%apacī,%} the derivation being from
 <F>2) St. Petersburg Dictionary, {%s.v.%}</F>
 <F>3) {%Altindisches Leben,%} 97. So also
 Ludwig, Translation of the Rigveda,
-, 342, 500.</F>
+{{, 342, 500->3, 342, 500||20241111|Dr. Dhaval Patel, Andhrabharati|https://github.com/sanskrit-lexicon/csl-orig/issues/614|}}.</F>
 <F>4) {%American Journal of Philology,%} 11,
 320 {%et seq.; Hymns of the Atharvaveda,%}
 503, 504. {%Cf.%} Jolly, {%Medicin,%} 89;
@@ -1839,7 +1839,7 @@ Myrobalan tree; also called {@Āmalaka,@} or {@Āmalakā.@}<sup>2</sup>
 i. 38, 6.</F>
 <F>2) The reading in Chāndogya Upani-
 ṣad, vii. 3, 1, is {%vāmalake,%} which may
-give {%ă°%} or {%ā°.%}</F>
+give {%ă˚%} or {%ā˚.%}</F>
 <LEND>
 
 <L>112<pc>1-030<k1>अमाजुर्<k2>अमाजुर्
@@ -1855,7 +1855,7 @@ x. 37, 3.</F>
 [Page1-031+ 43]
 
 <L>113<pc>1-031<k1>अमावास्यशाण्डिल्यायन<k2>अमावास्यशाण्डिल्यायन
-{@Amā-vāsya Śāṇḍilyāyana@}¦ is mentioned in the Vaṃśa
+{@{{Amā-vāsya Śāṇdilyāyana->Amā-vāsya Śāṇḍilyāyana||20170912|Dr. Dhaval Patel|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/410|}}@}¦ is mentioned in the Vaṃśa
 Brāhmaṇa<sup>1</sup> as the teacher of {@Aṃśu Dhānaṃjayya.@}
 <F>1) {%Indische Studien,%} iv. 373.</F>
 <LEND>
@@ -4881,7 +4881,7 @@ Brāhmaṇa, iv. 3, 4, 16, etc.; Jaiminīya
 Brāhmaṇa, i. 9; ii. 134; Chāndogya
 Upaniṣad, v. 24, 3; Kāṭhaka Upaniṣad,
 ii. 6, 17, etc.; Nirukta, ix. 8.</F>
-<F>2) ii. 16 ({%v. l. °ike%}).</F>
+<F>2) ii. 16 ({%v. l. ˚ike%}).</F>
 <F>3) i. 1, 4, 19.
 <div n="P"/>{%Cf.%} Zimmer, {%Altindisches Leben,%} 71;
 Oertel, {%Journal of the American Oriental%}
@@ -7493,7 +7493,7 @@ The goddess Sinīvālī is called {%svaupaśā,%}<sup>6</sup> an epithet of doub
 sense, from which Zimmer<sup>7</sup> conjectures that the wearing of
 [Page1-125+ 50]
 false plaits of hair was not unknown in Vedic times. What
-was the difference between the braids referred to in the
+was the difference between {{the braic->the braids||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} referred to in the
 epithets {%pṛthu ṣṭuka,%}<sup>8</sup> ‘having broad braids,’ and {%viṣita-ṣṭuka,%}<sup>9</sup>
 ‘having loosened braids,’ and the Opaśa cannot be made out
 from the evidence available. Geldner<sup>10</sup> thinks that the original
@@ -11186,7 +11186,7 @@ mentioned in the Sūtras, occurs in the Ṣaḍviṃśa Brāhmaṇa.<sup>1</sup>
 {@Kekaya@}¦ is the name of a tribe which in later days, and
 probably also in Vedic times, was settled in the north-west,
 [Page1-186+ 48]
-between the {@Sindhu@} (Indus) and {@Vitastā.@}<sup>1</sup> In the Vedic texts
+{{oetween->between||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} the {@Sindhu@} (Indus) and {@Vitastā.@}<sup>1</sup> In the Vedic texts
 the Kekayas are mentioned indirectly only in the name of their
 prince {@Aśvapati Kaikeya.@}<sup>2</sup>
 <F>1) Pargiter, {%Journal of the Royal Asiatic%}
@@ -11427,7 +11427,7 @@ Zimmer, {%Altindisches Leben,%} 156.</F>
 <LEND>
 
 <L>732<pc>1-189<k1>कोश<k2>कोश<h>2
-2. {@Kośa@}¦ denotes the body of a chariot.<sup>1</sup> Presumably it was
+2. {{{@Kosa@}->{@Kośa@}||20160315|Marcis Gasuns||print missing diacritic over s}}¦ denotes the body of a chariot.<sup>1</sup> Presumably it was
 fastened to the axles, but it was probably not very secure, as
 the body of Pūṣan's chariot is said not to fall.<sup>2</sup> The ropes<sup>3</sup>
 used to fasten the Kośa are perhaps referred to in the word
@@ -14093,7 +14093,7 @@ passage of the Rigveda,<sup>21</sup> but this is uncertain.
 <div n="P"/>Oxen were regularly used for ploughing or for drawing
 wagons ({%anaḍvāh%}), in which case they were, it seems, usually
 castrated.<sup>22</sup> Cows were not properly used for drawing carts,
-though they at times did so.<sup>23</sup> The flesh of both cows and
+{{hough->though||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} they at times did so.<sup>23</sup> The flesh of both cows and
 bulls was sometimes eaten ({@Māmsa@}). Cattle were certainly the
 [Page1-234+ 44]
 objects of individual ownership, and they formed one of the
@@ -15380,7 +15380,7 @@ seven red lines ({%lohinyo rājayaḥ%}).
 {@Caṇḍāla,@}¦<sup>1</sup> {@Cāṇḍāla,@}<sup>2</sup> are the variant forms of the name of a
 despised caste, which in origin was probably a tribal body,<sup>3</sup> but
 which in the Brahminical theory was the offspring of Śūdra
-fathers and Brahmin mothers.<sup>4</sup> The references to the caste in
+{{athers->fathers||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} and Brahmin mothers.<sup>4</sup> The references to the caste in
 he Yajurveda Saṃhitās and in the Upaniṣads show clearly
 hat it was a degraded one, but they yield no particulars.
 <F>1) Chāndogya Upaniṣad, v. 10, 7;
@@ -16795,7 +16795,7 @@ Upaniṣad Brāhmaṇa:
 <div n="P"/>({%a%}) Jayanta Pārāśarya (‘descendant of {@Parāśara@}’) is mentioned
 as a pupil of {@Vipaścit@} in a Vaṃśa (list of teachers).<sup>1</sup>
 <div n="P"/>({%b%}) Jayanta Vārakya (‘descendant of Varaka’) appears in the
-same Vaṃśa<sup>1</sup> as a pupil of {@Kubera Vārakya.@} His grandfather
+same Vaṃśa<sup>1</sup> as a pupil of {@Kubera Vārakya.@} His {{grandtather->grandfather||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}}
 is also mentioned there as a pupil of {@Kaṃsa Vārakya.@}
 <div n="P"/>({%c%}) A Jayanta Vārakya, pupil of {@Suyajña Śāṇḍilya,@} perhaps
 identical with the preceding, is found in another Vaṃśa.<sup>2</sup>
@@ -21037,7 +21037,7 @@ while the Indians, retaining the signification of ‘enemy,’ ex-
 tended it to include demon foes. Roth<sup>14</sup> considers that the
 meaning of human enemy is a transfer from the strife of gods
 [Page1-349+ 59]
-and demons. Lassen<sup>15</sup> attempted to connect the contrast
+and demons. Lassen<sup>15</sup> attempted to {{onnect->connect||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} the contrast
 {%daqyu: dasyu%} with that of {%daeva: deva,%} and to see in it a result
 of the religious differences which, according to Haug's theory,
 had separated the Iranians and the Indians. The word may
@@ -21402,7 +21402,7 @@ Upaniṣad.<sup>1</sup>
 {%lectio;%} see St. Petersburg Dictionary,
 {%s.v.%}). {%Cf.%} Delbrück, {%Die indogermanischen%}
 {%Verwandtschaftsnamen,%} 415, 416, who
-ignores the Bṛhadāraṇyaka passage.</F>
+{{igneres->ignores||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} the Bṛhadāraṇyaka passage.</F>
 <LEND>
 
 <L>1291<pc>1-353<k1>दारु<k2>दारु
@@ -24661,7 +24661,7 @@ as a destruction of the world, as Cowell understood the
 expression.<sup>4</sup> Jacobi<sup>5</sup> sees in the motion of the Dhruva the
 possibility of fixing a date, on the ground that the only star
 which could have been deemed a pole star, as ‘immovable,’ was
-one ({%a%} Draconis) of the third millennium B.C. But this attempt
+one ({%a%} Draconis) of the third {{millenium->millennium||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} B.C. But this attempt
 to extract chronology from the name of the star is of very
 doubtful validity.<sup>6</sup>
 <F>1) Āśvalāyana Gṛhya Sūtra, i. 7, 22;
@@ -25720,8 +25720,8 @@ the derivation of the Nakṣatra from the Chinese Sieou. The
 latter he did not regard as being in origin lunar mansions at all.
 He thought that they were equatorial stars used, as in modern
 astronomy, as a standard to which planets or other stars
-observed in the neighbourhood can be referred; they were, as
-regards twenty-four of them, selected about B.C. 2357 on
+observed in the neighbourhood {{can be eferred->can be referred||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}}; they were, as
+regards twenty-four of them, {{selecte about->selected about||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} B.C. 2357 on
 account of their proximity to the equator, and of their having
 the same right ascension as certain circumpolar stars which had
 attracted the attention of Chinese observers. Four more were
@@ -28968,7 +28968,7 @@ Delbrück,<sup>45</sup> that in the sacrifice the Patnī is usually mentioned
 in the singular, apparent exceptions being due to some mytho-
 logical reason.<sup>46</sup> Zimmer<sup>47</sup> is of opinion that polygamy is
 dying out in the Rigvedic period, monogamy being developed
-from polygamy; Weber,<sup>48</sup> however, thinks that polygamy is
+{{from pologamy->from polygamy||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}}; Weber,<sup>48</sup> however, thinks that polygamy is
 secondary, a view that is supported by more recent anthro-
 pology.<sup>49</sup>
 <div n="P"/>{%Polyandry.%} — On the other hand, polyandry is not Vedic.<sup>50</sup>
@@ -29197,7 +29197,7 @@ the Atharvaveda.<sup>143</sup> On the other hand, the Rigveda does not
 contemplate the custom anywhere, but on the contrary con-
 siders the widow as married apparently to the brother of the
 dead man.<sup>144</sup> The custom of Suttee would therefore appear
-during the Vedic age to have been in abeyance, at least as
+{{buring the Vedic->during the Vedic||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} age to have been in abeyance, at least as
 a general rule. At all times the practice seems to have been
 mainly usual among families of the warrior class, to judge
 from the other Indo-Germanic parallels.<sup>145</sup> In other classes
@@ -29519,7 +29519,7 @@ but no clear evidence of this can be
 adduced. The later custom is not con-
 clusive, since it is bound up with the
 usage of child marriage, which deprived
-both son and daughter of any free choice.
+both son and daughter of {{anyfree->any free||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} choice.
 {%Cf. ibid.,%} 315; Kaegi, {%Der Rigveda,%} 15.</F>
 <F>83) This is so natural as not to need
 express evidence. {%Cf., e.g.,%} the marriage
@@ -32027,14 +32027,14 @@ rence.<sup>1</sup>
 <L>1816<pc>1-525<k1>पितापुत्रीय<k2>पितापुत्रीय
 {@Pitā-putrīya@}¦ (‘relating to father and son’), used with Sam-
 pradāna (‘handing over’) means the ceremony by which a
-father, when about to die, bequeathes his bodily and mental
+father, when about to die, {{bequeathes->bequeaths||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} his bodily and mental
 powers to his son. It is described in the Kauṣītaki Upaniṣad.<sup>1</sup>
 <F>1) ii. 15. {%Cf.%} Weber, {%Indische Studien,%} 1, 408.</F>
 <LEND>
 
 <L>1817<pc>1-525<k1>पितामह<k2>पितामह
 {@Pitā-maha,@}¦ beside {@Tatāmaha,@} denotes from the Atharvaveda
-onwards<sup>1</sup> the ‘paternal grandfather,’ apparently as a ‘father in
+onwards<sup>1</sup> the ‘paternal grandfather,’ {{apparmtly->apparently||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} as a ‘father in
 a higher sense.’<sup>2</sup> The great-grandfather is {@Prapitāmaha@} and
 {@Pratatāmaha.@}<sup>3</sup> It is significant that there are no corrésponding
 Vedic words for maternal grandparents, and that the words
@@ -39827,7 +39827,7 @@ yaka Upaniṣad, pupils of {@Pāraśarīputra,@}<sup>1</sup> {@Paiṅgīputra,@}
 <L>2256<pc>2-101<k1>भार्गव<k2>भार्गव
 {@Bhārgava,@}¦ ‘descendant of {@Bhṛgu,@}’ is the patronymic of
 several teachers, including {@Cyavana@}<sup>1</sup> and {@Gṛtsamada.@}<sup>2</sup> Other
-Bhārgavas are also mentioned without indication of their
+Bhārgavas are also mentioned without {{dication->indication||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} of their
 personal names.<sup>3</sup>
 <F>1) Śatapatha Brāhmaṇa, iv. 1, 5, 1;
 Aitareya Brāhmaṇa. viii. 21.</F>
@@ -40749,7 +40749,7 @@ Taittirīya Saṃhitā, i. 1, 8, 1; iii. 2,
 {@Magadha@}¦ is the name of a people who appear throughout
 Vedic literature as of little repute. Though the name is not
 actually found in the Rigveda,<sup>1</sup> it occurs in the Atharvaveda,<sup>2</sup>
-where fever is wished away to the {@Gandhāṛis@} and {@Mūjavants,@}
+where fever is wished away to the {@Gandhāris@} and {@Mūjavants,@}
 northern peoples, and to the {@Aṅgas@} and Magadhas, peoples of
 the east. Again, in the list of victims at the Puruṣamedha
 (‘human sacrifice’) in the Yajurveda,<sup>3</sup> the Māgadha, or man of
@@ -44198,7 +44198,7 @@ Later the adjective Hastin alone became the regular name of
 the animal (like {@Mahiṣa@} of the ‘buffalo’). The elephant is
 also denoted in the Rigveda by the descriptive term Mṛga
 Vāraṇa,<sup>4</sup> the ‘wild or dangerous animal,’ the adjective {%vāraṇa%}
-similarly becoming one of the names for ‘elephant’ in the later
+similarly becoming one of the names for {{‘hant’->‘elephant’||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} in the later
 language. Pischel's view<sup>5</sup> that the catching of elephants by
 the use of tame female elephants is already alluded to in the
 Rigveda<sup>6</sup> seems very doubtful. In the Aitareya Brāhmaṇa<sup>7</sup>
@@ -46461,7 +46461,7 @@ passage<sup>1</sup> the expression {%śīrṣaṇyā raśanā,%} ‘head rope,�
 means not so much ‘reins’ as ‘headstall.’ In others<sup>2</sup> the
 sense of ‘traces’ seems certain, though sometimes<sup>3</sup> ‘reins’ or
 ‘traces’ may equally well be intended. Elsewhere the more
-general sense of ‘rope’ for fastening is meant.<sup>4</sup>
+general sense of ‘rope’ {{for stening->for fastening||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} is meant.<sup>4</sup>
 <F>1) i. 162, 8. {%Cf.%} {@Rajju.@}</F>
 <F>2) Rv. i. 163, 2. 5; x. 79, 7.</F>
 <F>3) Rv. iv. 1. 9; ix. 87, 1; x. 18, 14.
@@ -46678,7 +46678,7 @@ people's contributions, a plan with many parallels. It is also
 probable that the king could assign the royal right of mainten-
 ance to a Kṣatriya, thus developing a nobility supported by the
 people. Taxation would not normally fall on Kṣatriya or
-Brahmin; the texts contain emphatic assertions of the exemp-
+Brahmin; the texts {{contam emphatic->contain emphatic||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} assertions of the exemp-
 tion of the goods of the latter from the royal bounty.<sup>19</sup>In
 the people, however, lay the strength of the king.<sup>20</sup> See also
 {@Bali.@}
@@ -46700,7 +46700,7 @@ Varuṇa's spies, for Varuṇa is the divine counterpart of the
 human king.<sup>25</sup> Possibly such spies could be used in war
 also.<sup>26</sup>
 <div n="P"/>There is no reference in early Vedic literature to the exercise
-of legislative activity by the king, though later it is an essential
+of legislative {{activitv->activity||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} by the king, though later it is an essential
 [Page2-214+ 52]
 part of his duties.<sup>27</sup> Nor can we say exactly what executive
 functions devolved on the king.
@@ -49805,7 +49805,7 @@ Fick, {%op. cit.,%} 26 {%et seq.%}</F>
 {%et seq.;%} ii. 4, 9, 7, with Bühler's note;
 Manu, iv. 210 {%et seq.;%} Viṣṇu, 41, 7 {%et seq.;%}
 Fick, {%op. cit.,%} 30-33, who points out
-that the Jātakas contain little evidence
+that the Jātakas {{cohtain little->contain little||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} evidence
 on the practice. Senart, {%Les Castes dans%}
 {%l'Inde,%} 48 {%et seq.,%} 212 {%et seq.,%} attributes
 great importance to the question of
@@ -49819,7 +49819,7 @@ only at a solemn festival, when the
 whole {%gens%} renewed its blood kinship.
 If we have no evidence exactly estab-
 lishing this for the Gotra in early Vedic
-literature, we need not hesitate to
+literature, we need not {{nesitate->hesitate||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} to
 believe that in the earliest Vedic period
 the Gotra had solemn festivals of union,
 and of communication with the dead,
@@ -52670,7 +52670,7 @@ different version, which Weber, {%Episches%}
 and which omits all allusion to the
 ‘lordship’ of the Jahnus. This shows
 how little stress can-be laid on this
-late tradition.</F>
+{{latetradition->late tradition||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}}.</F>
 <F>17) xxi. 12, 2.
 <div n="P"/>{%Cf.%} Ludwig, Translation of the Rig-
 veda, 3, 121; Oldenberg, {%Zeitschrift der%}
@@ -52798,7 +52798,7 @@ Brāhmaṇa, xii. 7, 3, 2.</F>
 <LEND>
 
 <L>3001<pc>2-314<k1>विष्कन्ध<k2>विष्कन्ध
-{@Vi-ṣkandha@}¦ occurs several times in the Atharvaveda<sup>1</sup> as the
+{@Vi-ṣkandha@}¦ occurs {{severai->several||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} times in the Atharvaveda<sup>1</sup> as the
 name of a disease. As rem dies against it a lead amulet,<sup>2</sup> or
 hemp,<sup>3</sup> or a salve,<sup>4</sup> or the {@Ja giḍa@} plant are recommended for
 use.<sup>5</sup> Weber<sup>6</sup> suggests that the disease meant is ‘rheumatism,’
@@ -54534,10 +54534,10 @@ of non-Āryans.
 <div n="P"/>Some details are given of the life and dress of the Vrātyas.
 Their principles were opposed to those of the Brahmins: they
 beat those unworthy of correction.<sup>9</sup> Their leder (Gṛhapati) or
-householder wore a turban ({@Uṣṇīṣa@}), carried a whip ({@Pratoda@}),
+householder wore a {{turbrn->turban||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} ({@Uṣṇīṣa@}), carried a whip ({@Pratoda@}),
 a kind of bow ({@Jyāhroḍa@}), was clothed in a black ({%kṛṣṇaśa%})
 garment and two skins ({@Ajina@}), black and white ({%kṛṣṇa-valakṣa%}),
-and owned a rough wagon ({@Vipatha@}) covered with planks
+and owned a rough {{vagon->wagon||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} ({@Vipatha@}) covered with planks
 [Page2-344+ 51]
 ({%phalakāstīrṇa%}). The others,<sup>10</sup> subordinate to the leader, had
 garments with fringes of red ({%valūkāntāni dāmatūṣāṇi%}), two
@@ -54556,7 +54556,7 @@ the east: this possibility is so far supported by the fact that the
 Sūtras make the Brahmin receiving the gift of the Vrātya's
 outfit an inhabitant of {@Magadha.@} The Atharvaveda<sup>13</sup> does not
 help, for it treats the Vrātya in so mystical a way that he is
-represented as being in all the quarters. Indeed, Roth<sup>14</sup>
+represented as being in all the {{quacters->quarters||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}}. Indeed, Roth<sup>14</sup>
 believed that it was here not a case of the Vrātya of the Pañca-
 viṃśa Brāhmaṇa at all, but of a glorification of the Vrātya as
 the type of the pious vagrant or wandering religious mendicant
@@ -55713,7 +55713,7 @@ Brāhmaṇas<sup>2</sup> ‘grit’ or ‘gravel.’
 <F>1) Av. xi. 7, 21; Taittirīya Saṃhitā,
 v. 1, 6, 2; 2, 6, 2; 6, 4, 4, etc.</F>
 <F>2) Taittirīya Brāhmaṇa, i. 1, 3, 7;
-2, 1, 4; iii. 12, 6, Śatapatha Brāh-
+2, 1, 4; iii. 12, 6, {{atapatha->Śatapatha||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} Brāh-
 maṇa, ii. 1, 1, 8, etc.</F>
 <LEND>
 
@@ -56287,7 +56287,7 @@ yaka, xii. 11.</F>
 
 <L>3236<pc>2-372<k1>शामुल्य<k2>शामुल्य
 {@Śāmulya@}¦ in the marriage hymn of the Rigveda<sup>1</sup> denotes a
-woollen garment’ worn at night.
+{{collen->woollen||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} garment’ worn at night.
 <F>1) x. 85, 29. {%Cf.%} Zimmer, {%Altindisches Leben,%} 262.</F>
 <LEND>
 [Page2-373+ 36]
@@ -57957,7 +57957,7 @@ Dictionary, {%s.v.,%} and by Weber, {%Episches%}
 <F>8) iv. 29. 4; xviii. 3, 15.</F>
 <F>9) viii. 5. 9. Weber, {%Episches im%}
 {%vedischen Ritual,%} 27, n. 4, bases on this
-an improbable conjecture that he was
+an improbable {{conjeciure->conjecture||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}} that he was
 a Kṣatriya.</F>
 <F>10) i. 11, 2. But {%cf.%} Sieg, {%op. cit.,%} 61,
 n. 4, who takes the word adjectivally,
@@ -58543,7 +58543,7 @@ Max Müller, {%Ancient Sanskrit Literature,%}
 stream, probably a tributary of the Indus.<sup>2</sup>
 <F>1) x. 75, 6.</F>
 <F>2) Zimmer, {%Altindisches Leben,%} 14, 15;
-Ludwig, Translation of the Rigveda, 3,
+{{udwig->Ludwig||20210704|Dr. Sampada Savardekar|https://github.com/sanskrit-lexicon/csl-corrections/issues/67|}}, Translation of the Rigveda, 3,
 200, gives the form as Śvetī; Geldner,
 {%Rigveda, Glossar,%} 184, gives both forms.</F>
 <LEND>
@@ -58751,7 +58751,7 @@ ancient sacrificer. He may be identical with the next.
 <LEND>
 
 <L>3418<pc>2-414<k1>संवर्तआङ्गिरस<k2>संवर्तआङ्गिरस<h>2
-2. {@Saṃ-varta Āṅgirasa@}¦ (‘descendant of {@Aṅgiras@}’) is said in
+2. {@{{Saṃ-varta Āngirasa->Saṃ-varta Āṅgirasa||20160315|Jim Funderburk|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/252|proper name. two words saMvarta + ANgirasa  (Angirasa seems print err.)}}@}¦ (‘descendant of {@Aṅgiras@}’) is said in
 the Aitareya Brāhmaṇa<sup>1</sup> to have consecrated {@Marutta.@}
 <F>1) viii. 21, 12. {%Cf.%} Leumann, {%Zeitschrift der Deutschen Morgenländischen Gesell-%}
 {%schaft,%} 48, 67 {%et seq.%}</F>
@@ -59994,7 +59994,7 @@ below {@Bahrāmghāt.@} A branch of the
 Lower Gogrā, given off on the right,
 flowing in an old bed of the Gogrā,
 and falling into the Ganges after passing
-Balliā, is called the Chhotī (Lesser)
+Balliā, is called the Chotī (Lesser)
 Sarjū. {%Cf. Imperial Gazetteer of India,%}
 22, 109; 12, 302 (Gogrā); 23, 418
 (Eastern Tons); 26, Plate 31.</F>
@@ -62460,7 +62460,7 @@ the same text.<sup>4</sup>
 ṣad, vi. 2, 13 (Mādhyaṃdina = vi. 1,
 13 Kāṇva).</F>
 <F>4) Bṛhadāraṇyaka Upaniṣad, ii. 4, 12
-({%°khilya%}); iv. 5, 13 ({%°ghana%}).</F>
+({%˚khilya%}); iv. 5, 13 ({%˚ghana%}).</F>
 <LEND>
 
 <L>3670<pc>2-473<k1>सैर्य<k2>सैर्य
@@ -63045,7 +63045,7 @@ of {@Viśvantara@} in the Aitareya Brāhmaṇa (vii. 27, 1; 34, 7).
 <LEND>
 
 <L>3699<pc>2-482<k1>स्कन्ध्या<k2>स्कन्ध्या
-{@Skandhyā,@}¦ fem. plur., is used in the Atharvaveda<sup>1</sup> of a
+{@{{Skandhhyā->Skandhyā||20160113|Dr. Dhaval Patel|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/189|Dh}},@}¦ fem. plur., is used in the Atharvaveda<sup>1</sup> of a
 disease ‘of the shoulders,’ probably tumours of some kind.
 <F>1) vi. 25, 3. {%Cf.%} Bloomfield, {%Hymns of the Atharvaveda,%} 472, 473.</F>
 <LEND>

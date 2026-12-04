@@ -1,0 +1,20 @@
+2576c2576
+< {#agra#} and {#nI#}, from {#{{nIY->RIY||20161216|Jim Funderburk|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/323, batch 314|Cf WIL and WIL1819 RI}}#} to lead, <ab>aff.</ab> {#kvip#}.
+---
+> {#agra#} and {#nI#}, from {#{{nIY->RIY||20161216|Jim Funderburk|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/323, batch 314|Cf WIL and WIL1819 णी}}#} to lead, <ab>aff.</ab> {#kvip#}.
+19412c19412
+< {#aBi, {{nIY->RIY||20161216|Jim Funderburk|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/323, batch 314|Cf WIL and WIL1819 RI}}#} to guide, and {#ac#} <ab>aff.</ab>
+---
+> {#aBi, {{nIY->RIY||20161216|Jim Funderburk|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/323, batch 314|Cf WIL and WIL1819 णी}}#} to guide, and {#ac#} <ab>aff.</ab>
+19523c19523
+< {#aBi#} and {#{{nIY->RIY||20161216|Jim Funderburk|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/323, batch 314|Cf WIL and WIL1819 RI}}#} to guide or obtain, {#kta#} <ab>aff.</ab>
+---
+> {#aBi#} and {#{{nIY->RIY||20161216|Jim Funderburk|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/323, batch 314|Cf WIL and WIL1819 णी}}#} to guide or obtain, {#kta#} <ab>aff.</ab>
+28980c28980
+< {#ava#} down, {#{{nIY->RIY||20161216|Jim Funderburk|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/323, batch 314|Cf WIL and WIL1819 RI}}#} to obtain, in the causal form, {#GaY#} <ab>aff.</ab>
+---
+> {#ava#} down, {#{{nIY->RIY||20161216|Jim Funderburk|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/323, batch 314|Cf WIL and WIL1819 णी}}#} to obtain, in the causal form, {#GaY#} <ab>aff.</ab>
+57541c57541
+< {#upa#} over, {#{{nIY->RIY||20161216|Jim Funderburk|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/323, batch 314|Cf WIL and WIL1819 RI}}#} to obtain, {#ac#} affix; also with {#GaY#} affix {#upanAya#}, and with {#lyuw#} affix {#upanayana#}.
+---
+> {#upa#} over, {#{{nIY->RIY||20161216|Jim Funderburk|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/323, batch 314|Cf WIL and WIL1819 णी}}#} to obtain, {#ac#} affix; also with {#GaY#} affix {#upanAya#}, and with {#lyuw#} affix {#upanayana#}.

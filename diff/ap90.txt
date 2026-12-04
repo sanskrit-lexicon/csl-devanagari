@@ -1,0 +1,28 @@
+65755c65755
+< {#{{IjAja->IjAna||20170110||https://github.com/sanskrit-lexicon/CORRECTIONS/issues/332,|affix kAnac should give An}}#}¦ {%<ab>a.</ab>%} [{#yaj-tAcCIlye kAnac#}] <lbinfo n="Per+forming"/>
+---
+> {#{{IjAja->IjAna||20170110||https://github.com/sanskrit-lexicon/CORRECTIONS/issues/332,|affix कानच् should give आन्}}#}¦ {%<ab>a.</ab>%} [{#yaj-tAcCIlye kAnac#}] <lbinfo n="Per+forming"/>
+78177c78177
+< {#{{upahvE->upahve||20170110||https://github.com/sanskrit-lexicon/CORRECTIONS/issues/332,|ap90 gives hve, Ahve}}#}¦ {c1c} <ab>A.</ab> (<ab>P.</ab> also) {@1@} To invoke,
+---
+> {#{{upahvE->upahve||20170110||https://github.com/sanskrit-lexicon/CORRECTIONS/issues/332,|ap90 gives ह्वे, आह्वे}}#}¦ {c1c} <ab>A.</ab> (<ab>P.</ab> also) {@1@} To invoke,
+144031c144031
+< {#{{nicuMpaRaH->nicuMpuRaH||20170110||https://github.com/sanskrit-lexicon/CORRECTIONS/issues/332,|nicuMpuRaH according to the quotation of the RV 8.93.22}}#}¦ <ab>Ved.</ab> {@1@} The sea. {@--2@} An
+---
+> {#{{nicuMpaRaH->nicuMpuRaH||20170110||https://github.com/sanskrit-lexicon/CORRECTIONS/issues/332,|निचुंपुणः according to the quotation of the RV 8.93.22}}#}¦ <ab>Ved.</ab> {@1@} The sea. {@--2@} An
+156944c156944
+< {#{{paripfcCa->paripfcCA||20170110||https://github.com/sanskrit-lexicon/CORRECTIONS/issues/332,|paripfcCa is impossible without any termination}}#}¦ Question.
+---
+> {#{{paripfcCa->paripfcCA||20170110||https://github.com/sanskrit-lexicon/CORRECTIONS/issues/332,|परिपृच्छ is impossible without any termination}}#}¦ Question.
+162740c162740
+< {#{{picaqakaH->picaMqakaH||20170110||https://github.com/sanskrit-lexicon/CORRECTIONS/issues/332,|lost anusvara. from picaMqaH}}#}¦ A glutton ({#Odarika#}).
+---
+> {#{{picaqakaH->picaMqakaH||20170110||https://github.com/sanskrit-lexicon/CORRECTIONS/issues/332,|lost anusvara. from पिचंडः}}#}¦ A glutton ({#Odarika#}).
+187309c187309
+< {#{{brAhmaRAyaRaH->brAhmaRAyanaH||20170209||https://github.com/sanskrit-lexicon/CORRECTIONS/issues/336|corrected after AP1957, MW, PWG &c.; AP90 and VCP give brAhmaRAyaRaH but there is no reason for cerebralization of the last na.}}#}¦ A Brāhmaṇa <lbinfo n="descend+ed"/>
+---
+> {#{{brAhmaRAyaRaH->brAhmaRAyanaH||20170209||https://github.com/sanskrit-lexicon/CORRECTIONS/issues/336|corrected after AP1957, MW, PWG &c.; AP90 and VCP give ब्राह्मणायणः but there is no reason for cerebralization of the last न.}}#}¦ A Brāhmaṇa <lbinfo n="descend+ed"/>
+213335c213335
+< {#{{laDaka->laMGaka||20170110||https://github.com/sanskrit-lexicon/CORRECTIONS/issues/332,|from laMG}}#}¦ {%<ab>a.</ab>%} <ab>Ved.</ab> A transgressor,
+---
+> {#{{laDaka->laMGaka||20170110||https://github.com/sanskrit-lexicon/CORRECTIONS/issues/332,|from लंघ्}}#}¦ {%<ab>a.</ab>%} <ab>Ved.</ab> A transgressor,

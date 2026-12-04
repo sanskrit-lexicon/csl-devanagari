@@ -1647,7 +1647,7 @@ to look at and Puloma, the demon, noticing the un-
 usual brilliance of the child left the mother and child
 on the way and fled frightened. Pulomā returned to the
 āśrama carrying the child weeping profusely all the
-way and creating a lachrymal river called Vadhū-
+way and creating a {{lanchrymal->lachrymal||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} river called Vadhū-
 saras. As soon as she entered the āśrama the angry
 sage asked “Who told Puloma that you are my wife?”
 Pulomā then told her husband all that happened there
@@ -2915,7 +2915,7 @@ to make the sacrificial fire). Ajāmila met there a beauti-
 ful Śūdra woman. Forgetting everything, the Brahmin
 made her his wife and children were born to them.
 When that Brahmin, who was the very embodiment of
-all vices, reached the age of eighty-seven, the time came
+all vices, reached the age of {{eightyseven->eighty-seven||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}, the time came
 for him to die. Yamadūtas (Agents of Yama—the god
 of death) had arrived. The frightened Ajāmila shouted
 loudly the name of his eldest son, ‘Nārāyaṇa’. Hearing
@@ -2971,7 +2971,7 @@ devī screamed aloud. Suddenly Śiva appeared there
 with His sword. Even then Ajāmukhī refused to release
 Śacīdevī. Śiva rescued Indrāṇī (Śacīdevī) by cutting off
 Ajāmukhī's hands. Hearing this, Śūrapadmā sent his
-army and imprisoned the Devas. The imprisoned
+army and imprisoned the Devas. {{The imprisoend->The imprisoned||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 Brahmā at the instance of Śūrapadmā, restored Aja-
 mukhī's hands. Śūrapadmā's son, Bhānugopa fought
 against the remaining Devas and defeated them. (Skanda
@@ -4845,7 +4845,7 @@ AṂŚA¦. A sage of the family of Marīci.
 <div n="NI"/>1) {%Genealogy.%} He was descended from Viṣṇu through
 Brahmā, Marīci and Kaśyapa.
 <div n="NI"/>2) {%Birth.%} Marīci was one of the six sons, all ṛṣis, of
-Brahmā. These six sons, born parthenogenetically of
+Brahmā. These six sons, born {{parthogenetically->parthenogenetically||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} of
 Brahmā, were: Marīci, Aṅgiras, Atri, Pulastya, Pulaha
 and Kratu. Marīci had a son named Kaśyapa. Kaśyapa
 married the thirteen daughters of Dakṣa. The eldest of
@@ -5202,7 +5202,7 @@ would become the slave of the other. To prove herself
 to be right Kadrū, the same night, asked her sons to
 go and stay suspended in the hairs of Airāvata's tail.
 Some of the sons agreed to do so, while her other
-(prominent) sons like Ananta expressed their disincli-
+(prominent) sons like Ananta expressed their {{disincli->disincli- (disinclination)||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}-
 nation to do such an unethical act. Kadrū cursed these
 disobedient children of hers to die at the serpent yajña
 of Janamejaya, whereupon Ananta and his supporters
@@ -7436,7 +7436,7 @@ Chapter 67, Verse 83).
 ARIṢṬA¦ (ARIṢṬAKA). An asura, a servant of Kaṃsa.
 Once, at the instance of Kaṃsa he went to Gokula
 disguised as an ox to kill Śrī Kṛṣṇa. The ox instilled
-terror in people by tearing to pieces hills and mountains
+terror in people by tearing to pieces hills and {{mountaisn->mountains||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 [Page048-a+ 65]
 with its horns and bellowing like hell. But Śrī Kṛṣṇa
 faced the beast, and rained blows on him and it was
@@ -7726,7 +7726,7 @@ attacked him Arjuna became the most reputed archer
 in Bhārata.
 [Page050-a+ 65]
 <div n="NI"/>12) {%Jealousy of Dhṛtarāṣṭra.%} After the gurudakṣiṇā Arjuna
-marched against the neighbouring kingdom. He de-
+marched against the {{neighoouring->neighbouring||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} kingdom. He de-
 feated very easily in war the King of Yavana and the
 Kings Sauvīra, Vipula and Sumitra. These victories of
 Arjuna made the Kauravas very anxious; Dhṛtarāṣṭra
@@ -9415,7 +9415,7 @@ get one more lotus like this, we could make another casket
 and place it on the left side of this”. As soon as he heard it
 Aśokadatta said “If the King orders it shall be brought”.
 But the King said “Ho’ you need not go anymore
-on errands like this. This is not such an urgent need”.
+on {{erranda->errands||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} like this. This is not such an urgent need”.
 After a few days the fourteenth lunar night came. Leav-
 ing his wife the princess sleeping in the bed he left the
 palace and reached the burial-ground. He saw his mother-
@@ -9558,7 +9558,7 @@ Stanzas 42 and 43).
 <L>505<pc>062-a<k1>अष्टबन्ध<k2>अष्टबन्ध
 AṢṬABANDHA¦. A kind of plaster used for fixing idols
 in temples. The following eight things are mixed and
-ground consecutively for forty-one days and made ready
+ground consecutively for {{fortyone->forty-one||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} days and made ready
 to be put in the cavity around the idol when it is fixed
 there finally, (1) conch-powder (2) powdered myro-
 balam (3) resin (4) Kolipparal (a kind of rock) (5)
@@ -9707,7 +9707,7 @@ AṢṬAKA¦. See under Āṣṭika.
 <LEND>
 
 <L>521<pc>063-a<k1>अष्टक<k2>अष्टक<h>I
-AṢṬAKA I¦. A King of the Pūru dynasty.
+AṢṬAKA I¦. A King of the Pūru {{dyansty->dynasty||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}.
 <div n="NI"/>{%Genealogy.%} Descended in order from Viṣṇu as follows:
 Brahmā-Atri-Candra-Budha-Purūravas-Āyus-Nahuṣa-
 Yayāti-Pūru-Janamejaya-Prācinvā-Pravīra-Namasyu-
@@ -11080,7 +11080,7 @@ them. When this mighty fellow opens his mouth for
 yawning, three groups of women known as Puṃścalīs,
 Svairiṇīs and Kāminīs emerge from his mouth. He has
 with him a rasāyana called hāṭaka with which he can
-easily entice and seduce all who enter Atala and to
+{{eaisly->easily||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} entice and seduce all who enter Atala and to
 strengthen them for satisfying his lust. After enticing
 them with it, he enjoys uncontrolled pleasure with
 them, showering on them his amorous glances, bewitch-
@@ -11633,7 +11633,7 @@ as the moon from Anasūyā, the wife of Atri. (For that
 story, see PURŪRAVAS). There is a story about that
 also in the Brahmāṇḍa Purāṇa. Once when Brahmā
 was performing the task of creation, he experienced
-carnal passion. Sarasvatī was the offspring of that
+{{carnal passsion->carnal passion||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}. Sarasvatī was the offspring of that
 passion. When Brahmā saw her, he fell in love with her
 also. This made him feel angry towards Kāmadeva. He
 pronounced a curse that Kāmadeva should be burnt up
@@ -12325,7 +12325,7 @@ month the same day were all the fountains of the
 great deep broken up and the windows of heaven were
 opened and the rain was up on the earth for forty
 days and forty nights. In the self-same day entered
-Noah and Shem, and Ham and Japheth the sons of
+Noah and Shem, {{and Ham and japheth->and Ham and Japheth||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} the sons of
 Noah and Noah's wife and the wives of the sons
 with them into the ark. They and every beast after
 his kind and all the cattle after their kind and
@@ -13055,7 +13055,7 @@ dynasty). All the Kings of this dynasty ruled the coun-
 try from this city as their capital. Vasiṣṭha, the great
 preceptor of the Ikṣvāku Rājas, came to Ayodhyā dur-
 ing the period of the reign of Kalmāṣapāda, who was
-the thirty-fifth ruler in succession to Ikṣvāku. A quarrel
+the {{thirtyfifth->thirty-fifth||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} ruler in succession to Ikṣvāku. A quarrel
 broke out between Kalmāṣapāda and Vasiṣṭha during
 a hunting expedition, and Vasiṣṭha cursed the King
 and as the result the latter became a Rākṣasa. After
@@ -13659,7 +13659,7 @@ a) āmalakī (Emblic Myrobalam) b) Vibhītakī (Beleric Myrobalam) and c) Harīt
 <div n="NI"/>4. Mulaku—Raktamarica (chilli)
 <div n="NI"/>5. Tippali—Pippalī (long pepper)
 <div n="NI"/>6. Kūvala—Vilva (Bengal Kins)
-<div n="NI"/>7. Pāccotti—Lodhra (Symplocos Racemosa)
+<div n="NI"/>7. Pāccotti—Lodhra ({{symplocos->Symplocos||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} Racemosa)
 <div n="NI"/>8. Tātiri—Dhātakī (Grislea Tomentosa)
 <div n="NI"/>9. Nasyam—A method of introducing medicine through the nose
 <div n="NI"/>10. Intappū—Śallakī Puṣpa (Flower of Boswellia Thurifera)
@@ -13866,7 +13866,7 @@ where. (Śloka 68, Chapter 83, Vana Parva, M.B.).
 King Dyumatsena. (Śloka 18, Chapter 298, Vana
 Parva, M.B.).
 <div n="NI"/>1) {%How he got his name.%} Once a brahmin did not get
-a suitable man to officiate as priest for a śrāddha cere-
+a suitable man {{toofficiate->to officiate||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} as priest for a śrāddha cere-
 mony. He then prayed to his ancestors, Viśvedevas
 and Mahāviṣṇu for help and then Āpastamba appeared
 before him. The brahmin gave him food to his heart's
@@ -14115,7 +14115,7 @@ cloth and woollen blankets were made by them on a
 large scale. Iron was used by them with great skill.
 The manufacture of armours and the descriptions about
 them in Ṛgveda are ample evidence of the proficiency
-of the Āryas in ironmongery and blacksmithing. Sea
+of the Āryas in ironmongery and {{blacksmithy->blacksmithing||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}. Sea
 voyage was not familiar to them. References to traders
 cruising in boats in the Sindhu river do not give much
 importance to the cruising. In food rice and ghee were
@@ -15499,7 +15499,7 @@ quell the trouble. (Aṣṭama Skandha, Bhāgavata).
 
 <L>885<pc>099-a<k1>बल<k2>बल
 BALA¦ IX. A son of Māyāsura. He lived in a place in
-the netherlands called Atala. He created ninety-six
+the netherlands called Atala. He created {{ninetysix->ninety-six||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 different kinds of magic and gave them to the asura
 magicians who by the use of them gave the devas
 immense trouble.
@@ -15905,7 +15905,7 @@ branch to the mount Gandhamādana and without caus-
 ing any harm to the small hermits placed it there.
 (M.B., Ādi Parva, Chapter 30).
 <div n="NI"/>(2) When Duṣyanta entered the hermitage of Kaṇva
-he saw the Bālakhilyas doing penance, hanging down
+he saw the Bālakhilyas doing {{panance, hanging down->penance, hanging down||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 on the trees in the vicinity. (M.B., Ādi Parva, Chap-
 ter 7).
 <div n="NI"/>(3) In Vālmīki Rāmāyaṇa, Bālakāṇḍa, Sarga 51, it
@@ -17217,7 +17217,7 @@ Vālmīki Rāmāyaṇa).
 
 <L>980<pc>110-a<k1>भद्रमति<k2>भद्रमति
 BHADRAMATI¦. A very poor brahmin. This brahmin
-had six wives and two hundred and forty-four daughters.
+had six wives and two hundred and {{fortyfour->forty-four||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} daughters.
 (Nārada Purāṇam).
 <div n="NI"/>Once, hearing the glory of Bhūdāna (giving away land
 free to the deserved) he was much impressed and from
@@ -17338,7 +17338,7 @@ ture from the palace the wealth of the King began to
 wane and they became so poor that at the request of the
 queen the King Bhadraśravā went to his daughter to ask
 for help. The daughter gave his father a block of solid
-gold draped in a paper. But on his return to the
+gold {{drapped->draped||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} in a paper. But on his return to the
 palace when he opened the bundle he found there a
 block of charcoal instead of gold. On seeing the mis-
 hap the king burst into a cry.
@@ -17473,7 +17473,7 @@ Sabhā Parva, Chapter 7, Verse 22).
 <div n="NI"/>(5) Bhaga was also present at the installation of Subrah-
 maṇya as commander of the fighting forces. (M.B.,
 Śalya Parva, Chapter 45).
-<div n="NI"/>(6) After Devayuga (Deva age), the Devas assembled
+<div n="NI"/>(6) After Devayuga (Deva age), the Devas {{asembled->assembled||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 together and decided upon the share of yajñas due to
 each of them, and in thus fixing shares they left out
 Rudra. Enraged at this neglect Rudra made a bow
@@ -17629,7 +17629,7 @@ cārya have annotated, and written commentaries on
 the Gītā. There is a school of thought which believes
 that the Gītā was taught to Arjuna by Kṛṣṇa himself
 on the battle-field in something like tabloid form and
-that Vyāsa elaborated the mighty teaching in its present
+that Vyāsa {{eleborated->elaborated||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} the mighty teaching in its present
 form. The poet, Bāṇa, who flourished in the 7th
 century A.D., and the great Śaṅkara, who lived in the
 8th century believed that the Gītā was sung by Kṛṣṇa
@@ -18992,7 +18992,7 @@ Dvārakā sank down into the ocean. It describes the
 death of Śrī Kṛṣṇa and Balarāma also.
 <div n="NI"/>(17) {%Mahāprasthānika Parva.%} (Mahāprasthāna = Death).
 Dharmaputra entrusts his kingdom to his successor and
-along with his four brothers and wife Pāñcālī sets out
+{{alongwith->along with||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} his four brothers and wife Pāñcālī sets out
 on a long journey to Mahāmeru never to return. This
 journey to death is detailed in this Parva.
 <div n="NI"/>(18) {%Svargārohaṇa Parva.%} (Svarga = Heaven). This Parva
@@ -19213,7 +19213,7 @@ that time in the following positions: In the centre
 was Ilāvṛta and to the east was Bhadravarṣa. To the
 south-east was Hiraṇyaka and to the south was Bhārata.
 To the southwest was Hari and to the west was Ketu-
-māla. To the north-west was Cambaka and to the north
+māla. To the north-west was {{cambaka->Cambaka||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} and to the north
 was Kuruvarṣa. Beautiful Kiṃpuruṣa varṣa stood to the
 north-east of Ilāvṛta. There was neither the passage of
 time nor the fear of ageing or death in any of these
@@ -19295,7 +19295,7 @@ Udbhida and Nalakāraka. The western states are:
 Śūrppāraka, Vāridhāna, Durga, Cālīkaṭa, Pulīya, Sunīla,
 Tāmasa, Tāpasa, Kāraskara, Bhūmi, Nāsikānta, Sunarm-
 mada, Dārukaccha, Sumāheya, Sārasvata, Vātsiya,
-Surāṣṭra, Āvantya and Ārbuda. The following states lie
+Surāṣṭra, Āvantya and Ārbuda. The {{follwoing states lie->following states lie||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 adjacent to Vindhya: Kārūsa, Ekalavya, Mekala, Utkala,
 Uttamarṇa, Daśārṇa, Gopta, Kikarava, Tosala, Kosala,
 Traipura, Khelliśa, Turaga, Tuṃbara, Vahela, Niṣadha,
@@ -20829,7 +20829,7 @@ bhaṭa, son of Ugrabhaṭa, King of Rādhānagara, and
 bhaṭa. On the death of Ugrabhaṭa Bhīmabhaṭa, after
 killing Samarabhaṭa ascended the throne. And, on one of
 those days, he was transformed into a wild elephant as
-the result of the curse of a muni. But, he remembered
+the result of the curse of a muni. But, he {{iremembered->remembered||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 his previous existence, and, though turned into elephant
 could speak like men. Bhīmabhaṭa became a gandharva
 because he received and treated well once a traveller
@@ -22975,7 +22975,7 @@ created you?” Swelled with egoism Brahmā asked in
 reply:—“Who are you? Who are your parents? Let
 me hear it.” This talk ended in a quarrel. The origin of
 Bhagavān (the Lord) was from this quarrel. Immedi-
-ately after his birth the Lord took an unparalleled lute
+ately after his birth the Lord took an {{unparralleled->unparalleled||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} lute
 and playing it, went up to the sky. Śiva being defeated
 by Brahmā, bowed his head and coloured. While Para-
 meśvara was standing angrily thus, the fifth face told
@@ -23970,7 +23970,7 @@ opposite direction, folding his limbs when the teacher
 is lying or sitting near. The student should have his
 seat and bed one step lower than those of his teacher.
 The student should not sit in a careless manner in
-places where the teacher's eyes could reach. He should
+places where the teacher's eyes could {{reaeh->reach||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}. He should
 not utter the name of his teacher. If anybody speaks ill
 of his teacher he should close his ears and run away
 from the spot. If a Brahmacārī scoffs his teacher, he
@@ -23985,7 +23985,7 @@ or in a tower or on the steps or on rocks or in a boat. He
 should consider the teacher of his teacher as his teacher.
 He should not address his parents who visit the house
 of the teacher, without the permission of his teacher. He
-should respect learned men, holy men, sons of the
+should respect learned men, {{holymen->holy men||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}, sons of the
 teacher and those who are born of his family, as a
 teacher. If the wife of the teacher is of the caste of the
 teacher, the brahmacārī should consider her as his
@@ -24264,7 +24264,7 @@ Brahmarakṣas (demon friends), outcasts, robbers,
 dogs with tails cut off and finally as various kind of
 birds.” Thus she cursed the four of gaṇas. Then a
 gaṇa named Dhūrjaṭa said to Pārvatī: “Devī, this is
-unfortunate. They have not committed any severe
+unfortunate. They have not {{commited->committed||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} any severe
 crime.” Devī got angry at him and cursed him too:
 “May you also be born on the earth as a human be-
 ing.” After this Jaya the loved maid of Pārvatī reques-
@@ -24560,7 +24560,7 @@ Purāṇas. Sāvarṇi Manu taught this Purāṇa to Nārada.
 The theme of the Purāṇa is the story of Rathandhara.
 This Purāṇa contains eighteen thousand verses. It is
 stated in Agni Purāṇa, Chapter 272, that this Purāṇa
-is good to be given as a gift on the full moon day of the
+is good to be given as a gift on the full {{moonday->moon day||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} of the
 month of Māgha.
 <LEND>
 
@@ -25378,7 +25378,7 @@ Aṃśa 1, Chapter 13).
 <L>1354<pc>164-b<k1>बृहती<k2>बृहती<h>II
 BṚHATĪ II¦. One of the seven horses of the Sun. The
 seven horses of Sun are, Gāyatrī, Bṛhatī, Uṣṇik,
-Jagatī, Tṛiṣṭup, Anuṣṭup and Paṅkti. (Viṣṇu Purāṇa,
+Jagatī, Tṛṣṭup, Anuṣṭup and Paṅkti. (Viṣṇu Purāṇa,
 Aṃśa 2, Chapter 8).
 <LEND>
 
@@ -25578,7 +25578,7 @@ BUDDHIKĀMA¦. An attendant of Śubrahmaṇya. (M.B.
 Salya Parva, Chapter 46, Stanza 12).
 <LEND>
 
-<L>1366<pc>165-b<k1>बुद्धिस्म्<k2>बुद्धिस्म्
+<L>1366<pc>165-b<k1>बुद्द्हिस्म्<k2>बुद्द्हिस्म्
 BUDDHISM¦. <info n="English word"/> (BUDDHA-MATA). The origin of Bud-
 dhism was in the sixth century B.C. This new religion
 was shaped out of Hinduism that prevailed at that
@@ -26394,7 +26394,7 @@ Devī lies Mahiṣāsura with his head severed from body.
 There will also be standing near the idol a puruṣa (man)
 born from the neck of the Māhiṣa brandishing his wea-
 pon, and with the Śūla in his hand in all rage and
-vomiting blood and with red hairs and eyes. That
+{{womitting->vomiting||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} blood and with red hairs and eyes. That
 puruṣa is bound strongly on his neck with rope. The
 vehicle of the Devī is a lion. The Devī is mounted on
 the lion with her left leg on the asura lying below. This
@@ -28051,7 +28051,7 @@ Bhadru—Kṛta—Uśika—Cedi. The Cedi dynasty begins
 from Cedi and the land ruled over by Cedi came to be
 known as Cedirājya.
 <div n="NI"/>2) {%Other details regarding King Cedi.%}
-<div n="NI"/>1) Once Uparicaravasu conquered his land. (Śloka 2,
+<div n="NI"/>1) Once Uparicaravasu {{conqueredt->conquered||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} his land. (Śloka 2,
 Chapter 63, Ādi Parva).
 <div n="NI"/>2) Kareṇumatī, wife of Nakula, was a princess of
 Cedi rājya. (Śloka 79, Chapter 95, Ādi Parva).
@@ -28118,7 +28118,7 @@ out tin. (Sarga 37, Vālmīki Rāmāyaṇa).
 <LEND>
 
 <L>1519<pc>181-b<k1>चेङ्कण्णराज<k2>चेङ्कण्णराज
-CEṄKAṆṆARĀJA¦. See Jambukeśvara.
+{{CENKAṆṆARĀJA->CEṄKAṆṆARĀJA||20160315|Jim Funderburk|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/252|Spelled as 'nK' under jambukeSvara. May be a non-Sanskrit word}}¦. See Jambukeśvara.
 <LEND>
 
 <L>1520<pc>181-b<k1>चेन्नासु<k2>चेन्नासु
@@ -28194,7 +28194,7 @@ of his wife Ūrmilā. The eldest son was Takṣaka. Śrī
 Rāma after his return from the exile established a
 Kingdom called Agati on the eastern sea-shore and
 crowned Takṣaka as the King of that place. On the wes-
-tern side after subjugating the mlechhas (low-caste
+tern side after subjugating the mlechas (low-caste
 non-Hindu tribe) Śrī Rāma established another kingdom
 called Candramatī and installed Chatraketu as the King
 of that country. (Uttara Rāmāyaṇa).
@@ -28486,7 +28486,7 @@ Brahmahatyāsamaṃ smṛtam //</Poem>
 are tantamount to Brahmahatyā (killing of the brahmin).</F>
 Brahmā conceded the justness of this argument and
 agreed that, in future, a part of the result of yajñas
-shall go to citals. It was after this that havis (sacrificial
+shall go to citals. It was after this that havis ({{crificial->sacrificial||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 offering) which, in the course of being submitted to the
 fire falls on the sides of the pit of fire became the share
 of citals (termites). This promise of Brahmā pleased the
@@ -29158,7 +29158,7 @@ Chapter 14, Karṇa Parva).
 
 <L>1602<pc>187-b<k1>चित्रसेन<k2>चित्रसेन<h>VI
 CITRASENA VI¦. (ŚRUTASENA). Brother of Suśarmā,
-the king of Tṛigarta. These two brothers jointly
+the king of Trigarta. These two brothers jointly
 by an incessant downpour of arrows suffocated Arjuna
 in the battle-field. (Chapter 27, Karṇa Parva, M.B.).
 <LEND>
@@ -29415,7 +29415,7 @@ wavering devotion to you in thought, speech and deed.”
 Repeating this three times the king jumped into the
 fire. At this Mudgala, the priest, burst into anger and
 tore off the lock of hair on his head. So even today
-the descendants of Mudgala do not have hair-locks.
+the {{decendants->descendants||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} of Mudgala do not have hair-locks.
 Viṣṇu who is always affectionate to his devotees graci-
 ously appeared from the sacrificial fire and embraced
 the King. The King was then taken to Vaikuṇṭha.
@@ -29466,7 +29466,7 @@ CUCUKA¦ (Ṃ). A place in ancient south India. (Śloka
 <LEND>
 
 <L>1635<pc>189-a<k1>चूडाकर्ण<k2>चूडाकर्ण
-CŪḌĀKARṆA¦. The character of a Sannyāsī in a tale
+{{CŪDĀKARṆA->CŪḌĀKARṆA||20160615|Dr. Dhaval Patel|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/299|cUd}}¦. The character of a Sannyāsī in a tale
 in Pañcatantra.
 <LEND>
 
@@ -30237,7 +30237,7 @@ Parva, Chapter 208, Stanza 7).
 was crowned as the King of the subjects. (See under
 Pṛthu).
 <div n="NI"/>(3) It occurs in Mahābhārata, Sabhā Parva, Chapter
-11, Stanza 18, that Dakṣa was a member of the assembly
+11, Stanza 18, that Dakṣa was a member of the {{assemibly->assembly||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 of Brahmā.
 <div n="NI"/>(4) Dakṣa was one of those who visited Bhīṣma in his
 bed of arrows. (M.B. Śānti Parva, Chapter 47).
@@ -30249,7 +30249,7 @@ ters of Dakṣa.
 <LEND>
 
 <L>1669<pc>194-b<k1>दक्षसावर्णि<k2>दक्षसावर्णि
-DAKṢASĀVARṆI¦. The name of the ninth Manu.
+{{DAKSASĀVARṆI->DAKṢASĀVARṆI||20160414|Dr. Dhaval Patel|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/276|alphabetic misordering.}}¦. The name of the ninth Manu.
 During the regime of this Manu, there will be three
 classes of devas (gods) called the Parṇas, the Marīci-
 garbhas and the Sudharmans. Each of these gaṇas or
@@ -30556,7 +30556,7 @@ DAMAYANTĪ¦ Daughter of Bhīma the King of Vidar-
 bha. The most noble of all the Indian heroines, Dama-
 yantī has secured a place in the literatures of almost
 all the languages in the world. The famous hero Nala
-is her husband.
+{{is her huband->is her husband||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}.
 <div n="NI"/>1) {%The background of the story of Nala.%} During the time
 of the forest life of the Pāṇḍavas, Arjuna had gone to
 Kailāsa to do penance before Śiva for getting divine
@@ -30829,7 +30829,7 @@ an expert in horse-driving I am an expert in reckoning.
 I will tell you how many leaves and nuts there are
 in that Tanni Tree. There are five crores of leaves in
 both the branches together and two thousand and
-ninety-five nuts. They stopped the chariot and checked
+{{ninetyfive->ninety-five||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} nuts. They stopped the chariot and checked
 the tree and found the reckoning of the King correct.
 The King had the knowledge of the art called ‘Akṣahṛ-
 daya’. It was with this art that the king calculated
@@ -31363,7 +31363,7 @@ lated time the King will fine the artisan one svarṇa.
 If a man received money in advance on a promise to
 do a particular work and if he fails to do the work he
 will be fined one Kṛṣṇala of gold. (One Kṛṣṇala
-weighs three yava grains). If a man conceals his diseases
+weighs three {{yavagrains->yava grains||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}). If a man conceals his diseases
 and marries a damsel, she will be considered as a spins-
 ter and the man will be fined two hundred paṇas.
 If a cowherd agrees to look after the cows of another
@@ -31421,7 +31421,7 @@ Stanza 103.
 DAṆḌĪ II¦. A god. This god is worshipped as a waiter
 of the Sun. The sun is consecrated in a chariot of one
 wheel, yoked with seven horses, and wearing two lotus
-flowers. On the right side of the Sun his waiter Daṇḍī
+flowers. On the {{rightside->right side||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} of the Sun his waiter Daṇḍī
 will be standing as door-keeper with ink and pen in his
 hand, and on the left his waiter Piṅgala will be stand-
 ing with a stick in his hand. These two gate-keepers
@@ -31857,7 +31857,7 @@ killed all of them at the same moment. Because he
 faced his chariot to ten points at the same time and
 fought with enemies on those ten points Brahmā appre-
 [Page204-b+ 64]
-ciated his valiant fighting and charioteering and gave
+ciated his valiant fighting and {{charioteeering->charioteering||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} and gave
 him the name ‘Daśaratha’ (one who is capable of driving
 the chariot to ten points at the same time). Thus his
 original name was forgotten and he came to be known
@@ -32423,7 +32423,7 @@ DEVADĀSA¦. A rich Vaiśya extolled much in the Kathā-
 saritsāgara. He lived in Pātalipuṭra and had married the
 daughter of a very rich Vaiśya of Pauṇḍravardhana. After
 his father's death Devadāsa lost all his wealth in gamb-
-ling, and his wife forsook her impecunious husband and
+ling, and his wife {{foresook->forsook||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} her impecunious husband and
 returned home.
 <div n="NI"/>After roaming about for some time the helpless Devadāsa
 decided to go to his wife's house, and one mid-night
@@ -32827,7 +32827,7 @@ was over he visited Yudhiṣṭhira.
 vara ceremony he held for his daughter to which sons
 of munis were invited she chose Śvetaketu as her husband.
 (Śānti Parva, Southern Text, Chapter 22).
-<div n="NI"/>Devala had two very intelligent and forbearing sons.
+<div n="NI"/>Devala had two very intelligent and {{forebearing->forbearing||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} sons.
 (Viṣṇu Purāṇa, Part 1, Chapter 15).
 <LEND>
 
@@ -32839,7 +32839,7 @@ disciples of Vyāsa. (M.B. Prathama Skandha).
 about Devala. Devala was the son born to Asitamuni as
 the result of a boon granted by Śiva. Raṃbhā, the
 heavenly dancer fell in love with him. But, Devala did
-not reciprocate her love. So, she cursed him to become
+not {{reciprocrate->reciprocate||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} her love. So, she cursed him to become
 crooked in body. When he became crooked thus he
 came to be called Aṣṭāvakra. For six thousand years he
 did penance after which Kṛṣṇa and Rādhā appeared to
@@ -33725,7 +33725,7 @@ father was, they answered “Yayāti”, whereupon in
 great rage she ran up to her father. Yayāti too followed
 her. Devayānī told her father about the infidelity of
 Yayāti and he (Śukra) cursed that Yayāti be afflicted
-with old age. When Yayāti asked for redemption from
+with old age. When Yayāti asked for {{redumption->redemption||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} from
 the curse Śukrācārya told him that he could exchange
 his old age for the youth of somebody else.
 <div n="NI"/>Yayāti then called together all his five sons and asked
@@ -33776,7 +33776,7 @@ capacity), Smṛti (ability to remember), Śraddhā (atten-
 tion, concentration), Medhā (intellect), Svadhā, Svāhā,
 Kṣudhā (thirst), Nidrā (sleep), Dayā (compassion), Gati,
 (momentum), Tuṣṭi (pleasure, happiness) Puṣṭi (growth,
-progress), Kṣamā (patience, forbearance), Lajjā (sense
+progress), Kṣamā (patience, {{forberance->forbearance||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}), Lajjā (sense
 of shame), Jṛmbhā and Tandrā (laziness).
 <div n="NI"/>And, the Devī spoke to Mahāviṣṇu as follows:—After
 all, what is there to be wondered at. Whenever the
@@ -35178,7 +35178,7 @@ to sleep and the bear kept vigil. Then the lion suggested
 to the bear to push down the prince. The bear replied
 that he would never cheat a friend and that it was a
 great sin also to do so. After midnight the bear slept
-and the prince kept watch over. The lion then suggest-
+and the {{prince kept watchover->prince kept watch over||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}. The lion then suggest-
 ed to the prince to push down the bear. Thinking that
 he would be saved if the bear is given to the lion the
 unfaithful prince pushed the bear down. But the bear
@@ -35633,7 +35633,7 @@ Dharmadeva disappeared after this and the Pāṇḍavas
 returned to their āśrama. (Chapters 312 and 313 of
 Vana Parva, M.B.).
 <div n="NI"/>8) {%Ajñātavāsa (Life incognito).%} See under Arjuna.
-<div n="NI"/>9) {%Dharmaputra and the great battle.%} Events relating
+<div n="NI"/>9) {%{{Dharmaputra aad the great->Dharmaputra and the great||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} battle.%} Events relating
 to or involving Dharmaputra from the end of his life
 in disguise up to the end of the Mahābhārata battle
 are given below:
@@ -35916,7 +35916,7 @@ of Draviratha. (Chapter 277, Agni Purāṇa).
 DHARMASAKHA¦. A king of the Kekaya line of Kings.
 He had a hundred wives but no children. At last, at an
 old age, he got a son of Sucandrā, wife of his elder
-brother. But the hundred wives of Dharmasakha were
+brother. But the {{hunderd wives of Dharmasakha->hundred wives of Dharmasakha||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} were
 pining for having a son and so the king consulted his
 ministers and on their advice conducted a Putrakāmeṣṭi
 yajña (a sacred sacrificial ceremony for obtaining chil-
@@ -35959,7 +35959,7 @@ ran about like a mad man. After some days he died
 and because at the time of death he was thinking about
 the parrot he was born a parrot in his next birth. The
 jñānopadeśa of the siddha was still lingering in him
-while he died and so even in his life as a parrot the never
+while he died and so even in his life as a {{parro the never->parrot the never||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 lost the jñāna he had acquired in his previous life.
 (Chapter 122, Padma Purāṇa).
 <LEND>
@@ -36417,7 +36417,7 @@ stood in the city of Drupada, to stay for that night.
 Though the Pāṇḍavas were in the guise of Brāhmaṇas,
 Dhṛṣṭadyumna had his own doubts about their identity.
 [Page234-b+ 61]
-So he hid himself somewhere in the Palace and kept an
+So he hid himself {{somehwere->somewhere||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} in the Palace and kept an
 eye on them. This shows his peculiar trait of obser-
 vation. After this he returned to his Palace and
 pacified his father who had been much worried about
@@ -37616,7 +37616,7 @@ but in vain. At Śiva's request, Mahāviṣṇu entered the
 scene. He was also unable to subdue the Asura.
 Viṣṇu advised Vaiśravaṇa to seek the help of Dilīpa.
 Dilīpa went to Alakāpurī and encountered Vīrasena.
-Under the shower of arrows from Dilīpa, blood began
+Under the shower of {{arrows fram->arrowsfrom||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} Dilīpa, blood began
 to flow from the body of Vīrasena. But each drop of
 his blood came to life as a new Vīrasena and all those
 Vīrasenas continued a ceaseless battle with Dilīpa.
@@ -38259,7 +38259,7 @@ suggestion of the ministers, preparations were made for
 her svayaṃvara. Here also ill-luck pursued her. All
 the princes who arrived to take part in the svayaṃvara
 killed each other in mutual fight. Depressed and embit-
-tered by all this, Divyā decided to renounce all worldly
+tered by all this, Divyā decided {{torenounce->to renounce||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} all worldly
 pleasures and proceeded to the forest.
 <div n="NI"/>Once Śuka named Ujjvala came to Plakṣadvīpa.
 Moved to pity at the grief-stricken Divyā he taught her
@@ -38377,7 +38377,7 @@ the curse of Brāhmaṇas.
 DRĀVIḌA¦ BHĀṢĀ. (Dravidian Language). Linguists
 have classified the languages of the world under certain
 groups. Important among them are the Indo-European
-group, the Semitic group, the Hamitic group, the Ural
+group, the {{semitic->Semitic||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} group, the Hamitic group, the Ural
 Altaic group, the South East Asiatic group, the Dravi-
 dian group, Austric group, the Bantu group and the
 Chinese group.
@@ -39343,7 +39343,7 @@ forth Mṛtyu (death), the annihilator of all living
 objects, and Vedanā, from Raurava (a particular hell)
 brought forth Duḥkha (sorrow, grief). From Mṛtyu
 were born Jāti (caste), Jarā (wrinkles), Śoka (sorrow),
-Tṛṣṇā (covetouseness) and Krodha (anger). (Agni Pu-
+Tṛṣṇā ({{covetouseness->covetousness||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}) and Krodha (anger). (Agni Pu-
 rāṇa, Chapter 19).
 <LEND>
 
@@ -39375,7 +39375,7 @@ built a beautiful city called Hemapura and they lived
 there. Ere long they-had two sons, Dundubhi and
 Māyāvī, both of them equally distinguished in prowess.
 Uttararāmāyaṇa).
-<div n="NI"/>2) {%Dundubhi's relationship with Rāvaṇa.%} Maya did tapas
+<div n="NI"/>2) {%Dundubhi's {{relati->relationship||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} with Rāvaṇa.%} Maya did tapas
 for a daughter in the western plains of Mount Kailāsa.
 One of those days Pārvatī went out of Kailāsa to feed
 brahmins in celebration of the birthday of Subrah-
@@ -39478,7 +39478,7 @@ DUNDUBHINIHRĀDA¦. A powerful Rākṣasa, who was
 the son of Diti and the uncle of Prahlāda. When, in
 the fierce fight between the devas and the asuras the
 latter got absolutely defeated this Rākṣasa ascribed
-the reason for the failure to the brahmins and began
+the {{reson->reason||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} for the failure to the brahmins and began
 killing them. He captured the Kāśī temple and many
 other temples like it. In the circumstances Śiva gave
 refuge to the brahmins of Kāśī, and the Rākṣasa was
@@ -39575,7 +39575,7 @@ Chapter 9, Verse 33).
 <L>2166<pc>254-b<k1>दुर्ग<k2>दुर्ग
 DURGA¦(M). Fort. There are six kinds of forts, viz.
 Marudurgam, Jaladurgam, Pṛthvīdurgam Vanadurgam,
-Parvatadurgam, and Manuṣyadurgam. Among the
+{{Parvatadurgam, and Manuṣy adurgam->Parvatadurgam, and Manuṣyadurgam||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}. Among the
 above six Manuṣya durga is the most important (M.B.
 Śānti Parva, Chapter 56, 35).
 <LEND>
@@ -40229,7 +40229,7 @@ by way of gurudakṣiṇā (tuition fee), for the ācārya had
 to wreak vengeance upon Drupada (See under Droṇa).
 Though Duryodhana tried his best he could not capture
 Drupada. Not only that, Drupada defeated him also in
-fight. At this juncture it was Arjuna who presented
+fight. At this {{junture it was->juncture it was||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} Arjuna who presented
 Drupada as captive to Droṇa by way of gurudakṣiṇā.
 The incident proved to be another provocation for
 Duryodhana to hate the Pāṇḍavas.
@@ -40401,7 +40401,7 @@ your thigh, which you struck with your fingers
 just now.”
 <div n="NI"/>Greatly agitated over the curse Dhṛtarāṣṭra prayed
 the sage for redemption and the sage said: “if only
-your son resorts to forbearance and peace the curse
+your son resorts to {{forebearance->forbearance||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} and peace the curse
 will not take effect, otherwise it will come true.” And
 after making this announcement the sage returned to
 the forest. (M.B. Vana Parva, Chapter 10).
@@ -40502,7 +40502,7 @@ about the maharṣi's departure and assured Dharma-
 putra that he and his disciples would not return. (M.B.
 Vana Parva, Chapter 263).
 <div n="NI"/>13) {%War against Virāṭa.%} After twelve years' exile in the
-forest the Pāṇḍavas began their life incognito at Virāṭa
+forest the Pāṇḍavas began their life {{incogni to  at Virāṭa->incognito at Virāṭa||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 nagara. Kīcaka, brother-in-law of Mātsya, the Virāṭa
 King, was killed secretly by Bhīmasena, and news was
 spread that Kīcaka was killed by a Gandharva.
@@ -41062,7 +41062,7 @@ surmised that Santurodha and Ilin were one and the same individual.</F> Pravīra
 and Sumanta. Pratiratha begot Kaṇva and he, Medhā-
 tithi.
 <div n="NI"/>{%His reign.%} Within a short period of time Duṣyanta
-became the emperor of India. (Ādi Parva, Chapter 68,
+{{bacame the emperor->became the emperor||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} of India. (Ādi Parva, Chapter 68,
 Verse 3). His empire extended up to the sea, and he
 became an object of envy for other rulers. Under his rule
 the four castes flourished in affluence. None was threa-
@@ -41174,11 +41174,11 @@ is given below.
 <C n="1"/>{%Dvādaśādityas.%} <C n="2"/>{%Sign of the Zodiac.%} <C n="3"/>{%Colour%}
 <C n="1"/>1 Varuṇa. <C n="2"/>Meṣa (Aries) <C n="3"/>Black.
 <C n="1"/>2 Sūrya (Sun) <C n="2"/>Rṣabha (Taurus) <C n="3"/>Blood-colour.
-<C n="1"/>3 Sahasrāṃśu <C n="2"/>Mithuna (Gemini) <C n="3"/>Slightly red colour.
+<C n="1"/>3 Sahasrāṃśu <C n="2"/>Mithuna (Gemini) <C n="3"/>Slightly {{redcolour->red colour||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}.
 <C n="1"/>4 Dhātā <C n="2"/>Karkaṭaka (Cancer) <C n="3"/>Yellow.
 <C n="1"/>5 Tapana <C n="2"/>Siṃha (Leo) <C n="3"/>White.
 <C n="1"/>6 Savitā <C n="2"/>Kanyā (Virgo) <C n="3"/>Pure white.
-<C n="1"/>7 Gabhasti <C n="2"/>Tulā (Libra) <C n="3"/>Tawny colour.
+<C n="1"/>7 Gabhasti <C n="2"/>Tulā (Libra) <C n="3"/>{{tawny->Tawny||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} colour.
 <C n="1"/>8 Ravi <C n="2"/>Vṛścika (Scorpio) <C n="3"/>Yellow.
 <C n="1"/>9 Parjanya <C n="2"/>Dhanu (Sagittarius) <C n="3"/>Parrot-colour.
 <C n="1"/>10 Tvaṣṭā <C n="2"/>Makara (Capricorn) <C n="3"/>Snow-white.
@@ -41933,7 +41933,7 @@ of activity was a rice-field nearby.
 fell into the trap and lay there hanging inside the net.
 The rat coming that way saw the plight of the cat and
 jumped with joy. But soon the owl and the mongoose
-came to the spot and seeing their enemy, the cat, impṛi-
+came to the spot and seeing their enemy, the cat, impri-
 soned rushed to catch hold of the rat. The rat then did
 a very clever thing. It went and tore open the net
 imprisoning the cat and when the cat jumped out of the
@@ -42444,7 +42444,7 @@ world. Gaṇapati did nothing of the sort. But after a
 little time he went round his parents, viz., Śiva and
 Pārvatī. Asked for an explanation about his action
 Gaṇapati replied that since the whole universe existed
-in Śiva and Pārvatī, going around them was tantamount
+in Śiva and Pārvatī, going around them {{tantamount->tantamounted->||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 to touring round the world. Pleased at this reply his
 parents got Gaṇapati married first.
 <div n="NI"/>7) {%Vighneśvaratvam.%} (Power to remove all obstacles).
@@ -42843,7 +42843,7 @@ Mṛgamandā, Harī, Bhadramatā, Mātaṅgī, Śārdūlī,
 Śvetā, Surabhi, Surasā and Kadrū. Of the ten girls
 Surabhi in due course of time became mother of two
 daughters. Rohiṇī and Gandharvī. From Rohiṇī was
-born the cattle breed and horses were born from Gan-
+born the {{cattlebreed->cattle breed||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} and horses were born from Gan-
 dharvī. (Vālmīki Rāmāyaṇa, Araṇya Kāṇḍa, Canto 14).
 <LEND>
 
@@ -43353,7 +43353,7 @@ Asitamahāmuni stated the following about the birth of
 [Page279-b+ 63]
 a child to King Janaka. (Brahmāṇḍa Purāṇa. Chapter
 <div n="NI"/>48). Of the seven elements in the human body, viz.,
-Rasa, Rakta (blood), Māṃsa (flesh), Medas (fat),
+Rasa, Rakta (blood), Māṃsa (flesh), Medas {{(fost)->(fat)||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}},
 Asthi (bone), Majjā (marrow) and Śukla (seminal
 fluid) the last one, Śukla, is the most valuable. Brahma-
 bīja (the seed for production) is contained in Śukla.
@@ -44686,7 +44686,7 @@ to be dependent upon the Gayā tīrtha for your sus-
 tenance. Whoever comes to Gayā and gives offerings
 to you and performs the due rites for the souls of the
 departed, the souls of hundred generations of his
-ancestors will be transferred from hell to heaven where
+ancestors will be {{transfered->transferred||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} from hell to heaven where
 they will attain final beatitude.”
 <div n="NI"/>Thus did Gayātīrtha become famous. (Agni Purāṇa,
 Chapter 144).
@@ -44800,7 +44800,7 @@ karṇa in the Purāṇas.
 of Dārukāsura) about the birth of Ghaṇṭākaṛṇa.
 Dāruka, after having secured a boon from Brahmā, used
 to harass the world too much and when his depre-
-dation became unbearable Śiva created Bhadrakālī
+dation {{hecame unbearable->became unbearable||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} Śiva created Bhadrakālī
 from his third eye and she killed the asura. Mandodarī
 wife of Dāruka and daughter of Maya was sunk in
 grief at the death of her husband. She began to do
@@ -45282,7 +45282,7 @@ Greatly pleased at the King for setting her free from
 Kolāhala, Śuktimatī gave her children to the King. The
 King brought up the son and made him the chief of his
 army. The girl was brought up and named Girikā and
-when she was of marriageable age the King married her.
+when she was of {{marriagable->marriageable||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} age the King married her.
 <div n="NI"/>When once Girikā was having her monthly period the
 King was forced to go to the forests for hunting. While
 in the forests he saw the animals having sexual acts and
@@ -45845,7 +45845,7 @@ ter 46, Śalya Parva).
 
 <L>2490<pc>295-a<k1>गोतम<k2>गोतम
 GOTAMA¦. A sage named Gotama, son of Rahūgaṇa,
-is found everywhere in Ṛgveda. The seventy-fourth
+is found everywhere in Ṛgveda. The {{seventyfourth->seventy-fourth||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 sūkta in the thirteenth anuvāka of the first maṇḍala of
 Ṛgveda is composed by this sage. There are many other
 sūktas also in his name. This sage is not the Gautama,
@@ -46280,7 +46280,7 @@ is offering of bali with flower, Sandalwood, clothes and
 bread (all black in colour) and lighting of lamps and
 fuming.
 <div n="NI"/>Gomukhī attacks the child, in the third month. Abnor-
-mal sleep, exessive urination etc. are the main symptoms
+mal sleep, {{exessive->excessive||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} urination etc. are the main symptoms
 of the attack. Bali in the morning with barley, flesh,
 milk, rice etc. and exposure to the fumes of ghee at
 noon are the treatment for the illness. To bathe the
@@ -46468,7 +46468,7 @@ in Kerala and in Tamil Nāḍu. Buddha also is called
 called Pūrṇā and Puṣkalā are also found. Śabarimala
 Śāstā is yogamūrti (in yogic pose).
 <div n="NI"/>In most of the grāmadeva temples idols of the Devas
-are not found. A pīṭha (stool-like seat) is supposed as
+are not found. A pīṭha (stool-like seat) {{is supoosed as->is supposed as||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 the seat of the Deva and it represents the Deva also.
 But, in some temples weapons like the sword, the club
 etc. are found. Offerings to the deity in grāmakṣetras
@@ -46896,9 +46896,9 @@ Guṇāḍhya abandoned his knowledge of all languages
 and bidding adieu to the King by gestures left for the
 Vindhyan forests.
 <div n="NI"/>When Guṇāḍhya went to the forests Kāṇabhūti, King
-of the satans was not in his place. He heard the
+of the {{Satans was not->satans was not||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} in his place. He heard the
 satans speaking in their peculiar language and intelli-
-gent that he was he picked up the language,
+gent that he was he {{picked up the language.->picked up the language,||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 and when Kāṇabhūti came he spoke to him in his own
 language. Kāṇabhūti told in the satanic language the
 great stories of seven Vidyādharas. Guṇāḍhya took
@@ -48814,7 +48814,7 @@ mountainous regions. It has the colour (red) of the sky
 at sunset. (Vana Parva, Chapter 158, Verse 94).
 <LEND>
 
-<L>2680<pc>313-b<k1>हिप्पोच्रैतुस्<k2>हिप्पोच्रैतुस्
+<L>2680<pc>313-b<k1>हिप्पोच्रइतुस्<k2>हिप्पोच्रइतुस्
 HIPPOCRAITUS¦. <info n="English word"/> A Greek scientist and thinker. Father
 of the Allopathic system of medicine. He has written
 a book on medicine consisting of nearly seventy parts,
@@ -49838,7 +49838,7 @@ Sabhā is the most magnificent. (M.B. Sabhā Parva,
 Chapter 7).
 <div n="NI"/>17) {%Indra and Kāmadhenu.%} Once Indra saw Surabhi, the
 Kāmadhenu, crying in the Indraloka. He asked her
-why she was crying. Surabhi answered: “My Lord, the
+why she was crying. {{Surabhi answerd->Surabhi answered||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}: “My Lord, the
 cattle, who are my children are groaning in the world
 under the yoke of the farmer. I was overwhelmed with
 grief at the sight of their sufferings” Indra's heart meltt-
@@ -50400,7 +50400,7 @@ life is given in the Mahābhārata.
 <div n="NI"/>The Pāṇḍavas, towards the end of their lives entered
 the forest and were travelling to the north. Dharma-
 putra who was walking in front, was followed by a dog.
-On the way the four brothers and Pāñcālī fell down
+On the way the four brothers and {{Pāñcātī->Pāñcālī||20160504|anonymou, Jim Funderburk||}} fell down
 dead. Dharmaputra continued his journey accompanied
 [Page324-b+ 65]
 by the dog without turning back or looking behind. At
@@ -50483,7 +50483,7 @@ a place there long ago. Ambarīṣa had performed many
 more acts of holiness than Sudeva. Yet Sudeva attained
 Heaven earlier than Aṃbarīṣa. Aṃbarīṣa asked Indra
 why it was so. Indra answered that just as Aṃbarīṣa had
-performed many sacrifices, Sudeva had performed many
+performed many {{sacifices, Sudeva->sacrifices, Sudeva||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} had performed many
 war-sacrifices. He added that war-sacrifices were as
 efficacious for attaining Heaven as other kinds of sacrifices
 (M.B. Śānti Parva, Chapter 98).
@@ -50606,7 +50606,7 @@ were not able to defeat the Asuras. Indra in distress
 approached Viṣṇu for refuge. Viṣṇu advised him to
 seek the help of Kakutstha, King of Ayodhyā. So Indra
 with the other gods went to Ayodhyā. When Kakutstha
-heard about their appeal for help, he gladly offered
+heard about their appeal for help, he {{glady offered->gladly offered||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 his help but only on condition that Indra became his
 vehicle. Seeing no other way, Indra assumed the
 form of a bull and Kakutstha, riding on the back of
@@ -50729,7 +50729,7 @@ and reported it to Indra, (Ṛgveda, 1st Maṇḍala, 11th
 Anuvāka, 62nd Sūkta).
 <div n="NI"/>79) {%Indra and Dadhīca.%} Dadhīca (Dadhīci) was the son
 of Atharva. He used to scare away the Asuras by his
-terrible look. Once when he had gone to Heaven, the
+{{eerrible look->terrible look||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}. Once when he had gone to Heaven, the
 earth became infested with Asuras. Indra set out to
 [Page327-a+ 65]
 fight them. He tried to find out whether Dadhīca had
@@ -51709,7 +51709,7 @@ tasmāttaddīpavat svayam //
 Bhāsakaṃ viddhi parvata /
 ata eva ca nityatvaṃ
 Siddhaṃ samvittanormama //</Poem>
-<div n="NI"/>(If Caitanya is not self-illuminating then it is subject
+<div n="NI"/>(If {{caitanya is not self-illuminating->Caitanya is not self-illuminating||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} then it is subject
 to the drawback of Anavasthādoṣa (Absence of finality).
 If Caitanya does not possess the quality of light and
 illumination there should necessarily be something else,
@@ -52204,8 +52204,8 @@ of sleep, completely severs its connection with the
 organs of senses, the organs of action, mind, the
 Prāṇamayakośa (the chest of the life-breaths), the
 manomaya kośa (the cask of mind) and Vijñānamaya
-Kośa, the chest of knowledge or understanding. The mind,
-the sense organs, Sūkṣmaśarīra (the subtle body) and
+Kośa, the chest of knowledge {{orunderstanding->or understanding||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}. The mind,
+the sense organs, Sūkṣmaśarīra (the {{suble->subtle||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} body) and
 the actions are the items which could abandon the
 connection with jīvātmā (individual soul). In sleep
 the jīvātmā separating all its connections, for the time
@@ -52221,7 +52221,7 @@ praviviktabhuk taijaso. (Dvitīyapāda Māṇḍūkya)</F>As an eagle folds its 
 and falls down weary and tired, after flying round in
 the air for a long time, the individual soul, avoiding
 all desires and having no dreams, takes rest. The soul
-sleeps in the nāḍī, with seventy-two thousand branches
+sleeps in the nāḍī, with {{seventytwo->seventy-two||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} thousand branches
 called ‘hita’, like a child or a King or Brahman.
 During sleep the mind, senses etc. are not destroyed.
 They only keep away. They reappear when the man
@@ -52606,7 +52606,7 @@ he had lived in ‘Śhoorappak’ and that he had been an
 ardent devotee of ‘Iya’ God. When the gods decided
 to destroy mankind by a great flood the God Iya called
 his devotee Utnāpiṣṭim and said to him “You, man of
-Śhoorappak, the son of Ūrbārtūtū: Demolish your house
+{{shoorappak, the son of->Śhoorappak, the son of||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} Ūrbārtūtū: Demolish your house
 and build a ship. Leave off your wealth and search for
 your life. Cast away your property and save your life.
 Bring the seeds of every living thing into the ship. The
@@ -52616,7 +52616,7 @@ Noah”. The scientists are of opinion that in pre-historic
 times the three continents of Asia, Europe and Africa
 were one continent and that by earthquake or some
 other reason the south part of Europe had sunk down
-and water flowed in and thus the Mediterranean Sea
+and water flowed in and thus the {{mediterranean sea->Mediterranean Sea||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 came into existence. At a time when the far off regions
 of the earth were unknown, the people who escaped
 the flood imagined that the entire world had been sub-
@@ -52893,7 +52893,7 @@ vata, Skandha 9).
 <L>2842<pc>341-a<k1>जाम्बवान्<k2>जाम्बवान्
 JĀMBAVĀN¦. A monkey of extraordinary might. He
 was the minister of Sugrīva.
-<F>1) It is difficult to ascertain whether Jāmbavān was a monkey or a bear. In some of the Indian languages he is described as a
+<F>1) It is difficult to ascertain whether Jāmbavān was a monkey or a bear. In some of the Indian languages he is {{descri bed->described||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} as a
 monkey. In Malayālaṃ he was thought of as a monkey from ancient period. In Vālmīki Rāmāyaṇa, which is the original work, Jāmba-
 vān is denoted by the words ‘Kapi’ (monkey) and Rkṣa (bear). Jāmbavān is called Ṛkṣapuṅgava in Vālmīki Rāmāyaṇa Bālakāṇḍa
 Sarga 17. From this it is to be assumed that Jāmbavān was a bear. In the same chapter it occurs that, it was the aim of Brahmā to
@@ -52935,7 +52935,7 @@ when there was no universe or time his age or date
 of birth could not be ascertained. At the time of Śrī
 Rāma Jāmbavān was six Manvantaras (age of a Manu)
 and for hundred and sixtyfour Caturyugas (a period of
-four yugas) old. (The present age is the twenty-eighth
+four yugas) old. (The present age is the {{twentyeighth->twenty-eighth||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 Caturyuga of the seventh Manu). Jāmbavān had wit-
 nessed all the incarnations from Matsya to Śrī Rāma.
 (Kamba Rāmāyaṇa Pūrva Kāṇḍa).
@@ -53105,7 +53105,7 @@ long mountain ranges which divide the island into
 nine countries, which look like nine petals of the lotus
 flower. Each of these nine countries has an area of nine
 thousand yojanas. The two countries of the north and
-south extremities are bow-shaped. Four of the remain-
+south extremities are {{bowshaped->bow-shaped||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}. Four of the remain-
 ing seven are longer than the rest. The central country
 is square. This country is known as llāvṛtta, at the
 centre of which there is the mountain Sumeru with
@@ -53129,7 +53129,7 @@ Nīla and Niṣadha as boundaries. At the foot of the
 mount Mahāmeru, there are the mountains of
 Mandara, Meru, Supārśvaka, Kumuda and many
 others. On those mountains big trees like ñāval
-(Syzygium jambolanum) Mākanda (Mango tree)
+({{syzygium->Syzygium||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} jambolanum) Mākanda (Mango tree)
 Kaṭambu (Naucka Candamba) banyan etc. grow in
 plenty. On the top of these mountains there are four
 lakes, full of milk, honey, juice of sugarcane and sweet
@@ -53494,7 +53494,7 @@ wanted to test the King. By her yogic powers she
 assumed the form of a very beautiful woman and visited
 Janaka's palace. She was offered a seat by the King,
 and seated on the stool she took her soul into the
-body of Janaka, and the soul entered into a discussion
+body of Janaka, and the soul {{entered into a dicussion->entered into a discussion||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 on philosophic subjects with Janaka. Sulabhā was thus
 convinced about the unique scholarship of the King
 and left the palace ashamed about her attempt to
@@ -54320,7 +54320,7 @@ may use Kuśa grass, Kṣatriyas ñānal grass and Vaiśyas
 Darbha grass called balbaja to make belts of customary
 three darns or five darns with a knot. A celibate should
 have a stick. For Brāhmaṇas the stick should be made
-of Bilva (Aegle marmelos) or “palāśa” (Butea frondosa)
+of Bilva (Aegle marmelos) or {{“palāśa” (butea frondosa)->“palāśa” (Butea frondosa)||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 and for Kṣatriyas, of banyan or blackwood. (Mimosa
 catechu) and for Vaiśyas, of Dillenia speciosa (Uka
 tree) or fig tree. For Brāhmaṇas the stick should
@@ -55238,7 +55238,7 @@ in the battle of Bhārata. (M.B. Bhīṣma Parva, Chapter
 Chapter 5, Stanza 30 that this King was killed by
 Abhimanyu.
 <F>1.) The Mahābhārata mentions two princes of Magadha, bearing the same name ‘Jayatsena’. The fathers of both of them happen
-to be Jarāsandhas. But it is said that after the death of the famous Jarāsandha his son Sahadeva became king. This Sahadeva, with his
+to be Jarāsandhas. But it is said that after the death of the {{famovs->famous||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} Jarāsandha his son Sahadeva became king. This Sahadeva, with his
 brother Jayatsena took the side of the Pāṇḍavas and fought against the Kauravas. Hence the King Jayatsena mentioned here must be the
 son of some other Jarāsandha of the Kingdom of Magadha.</F>
 <LEND>
@@ -55648,7 +55648,7 @@ Nala).
 <LEND>
 
 <L>3007<pc>358-b<k1>जीवात्मन्<k2>जीवात्मन्
-JĪVĀTMAN¦ {%(The individual life or soul).%} The Apara-
+JĪVĀTMAN¦ {%({{The induvidual life->The individual life||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} or soul).%} The Apara-
 brahman (which is next to the highest Brahman) that
 is so minute and subtle is called Jīvātman. Parabrahman
 is God almighty. It is mentioned in Taittirīyopaniṣad
@@ -57056,10 +57056,10 @@ had three children, Manu, Yama and Yamī. Of them,
 Yama has the task of taking away the souls of those
 whose life-span is at an end. Once Saṃjñā who was
 unable to bear the dazzling brilliance of Sūrya, ordered
-her maid Chhāyā to attend on him and went to the
+her maid Chāyā to attend on him and went to the
 forest for performing penance. Mistaking her for his
 wife Saṃjñā, Sūrya begot of her three sons namely,
-Śaniścara, Manu and Tapatī. Once Chhāyā cursed
+Śaniścara, Manu and Tapatī. Once Chāyā cursed
 Yama for disobedience. Then Sūrya and Yama under-
 stood that she was not Saṃjñā. After that the Aśvinī-
 kumāras, Revanta and Bhayā were born to Sūrya and
@@ -57181,7 +57181,7 @@ as Fate has ordained.
 <div n="NI"/>(2) {%Andhatāmtsram.%} This hell is intended for the wife
 who takes food after deceiving the husband or the hus-
 band who takes food after deceiving his wife. The
-punishment there is the same as that of Tāmisram except
+{{punishmen there is->punishment there is||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} the same as that of Tāmisram except
 the beating. But the excruciating pain suffered by the
 victims on being tied fast with Yama's rope by his
 servants, makes them fall down senseless.
@@ -57772,7 +57772,7 @@ yuga etc. One thousand Caturyugas form one day for
 Brahmā, and it (Brahmā's one day) has 14 Manus.
 <div n="NI"/>Again, Chapter 8, Part 2 of the Viṣṇu Purāṇa has the
 following to say about Kālamāna.
-<div n="NI"/>Fifteen Nimiṣas make one Kāṣṭhā, thirty Kāṣṭhās one
+<div n="NI"/>Fifteen {{nimisas make one Kāṣṭhā,->Nimiṣas make one Kāṣṭhā,||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} thirty Kāṣṭhās one
 Kalā, thirty Kalās one muhūrta and thirty muhūrtas
 one day and night. Day is long or short according to
 the length or shortness of parts of the day, like morning,
@@ -58405,7 +58405,7 @@ nāga, Purāṇanāga etc. and from them were born all
 kinds of nāgas on earth. (Ādi Parva, Chapter 35).
 Kāliya possessed one thousand heads. (Bhāgavata,
 10th Skandha).
-<div n="NI"/>2) {%Kāliya took his abode in Kālindī.%} Vinatā and Kadrū
+<div n="NI"/>2) {%Kāliya {{taok->took||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} his abode in Kālindī.%} Vinatā and Kadrū
 were wives of Kaśyapa. The former was the mother
 of Garuḍa and the latter of the nāgas. In a wager
 Vinatā was defeated and had to become the slave of
@@ -58584,7 +58584,7 @@ a man-eating Rākṣasa who would roam about for twelve
 years in the woods. Thus Mitrasaha became a Rākṣasa.
 (Śiva Purāṇa, Śivarātri Māhātmya).
 <div n="NI"/>7) {%How Mitrasaha got the name “Kalmāṣapāda.”%} Mitra-
-saha became very angry when he was cursed by
+saha became very {{angry whan->angry when||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} he was cursed by
 Vasiṣṭha. He decided to pay back in the same coin by
 cursing Vasiṣṭha also. He took water in his hand and
 was about to throw it down with the words of curse.
@@ -60027,7 +60027,7 @@ two holy places were very ancient ones. Vana Parva,
 praises Kanyākumārī at many places. If any one bathes
 at this place one will become very famous. (Anuśāsana
 Parva, M.B.).
-<div n="NI"/>Chapter eighty-five of Araṇya Parva, of Bhāṣā Bhārata
+<div n="NI"/>Chapter {{eightyfive->eighty-five||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} of Araṇya Parva, of Bhāṣā Bhārata
 speaks praisingly of Kanyākumārī and Gokarṇa among
 other places. It says thus:
 [Page386-b+ 63]
@@ -62452,7 +62452,7 @@ born again as animals in Kālañjara hills. Because of
 their abstinence due to knowledge they cast off their
 lives by Prapatana (jumping down from the top of the
 mountain) and were born again as Ruddy geese, in the
-Mānasasaras when their names were Sumanas, Kusuma,
+{{Mānasasaras whentheir->Mānasasaras when their||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} names were Sumanas, Kusuma,
 Vasu, Citradarśī, Sudarśī, Jñātā and Jñānapāraga—
 names conforming to their character. The seven brothers
 became pure and sinless by their union with God the
@@ -62556,7 +62556,7 @@ Parva, Chapter 84).
 <LEND>
 
 <L>3436<pc>401-b<k1>कौशिकाचार्य<k2>कौशिकाचार्य
-KAUŚIKĀCĀRYA¦. The king Ākṛiti. It is mentioned in
+KAUŚIKĀCĀRYA¦. The king Ākṛti. It is mentioned in
 Mahābhārata, Sabhā Parva, Chapter 21, that this King
 ruled over Saurāṣṭra and was known also by the name
 Kauśikācārya.
@@ -63077,7 +63077,7 @@ also known as Tṛkkala. The assembly hall of tṛk-
 kūṭṭa is called Koṭṭil. This hall was erected generally
 beside the temple. The chief officer of the temple
 was the chairman of the tṛkkūṭṭa (assembly of
-the people). When a tṛkkūṭṭa is assembled, sixty-four
+the people). When a tṛkkūṭṭa is {{assembled, sixtyfour->assembled, sixty-four||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 elders of the “taras”, the “accas” (officers) of Kazhakas,
 [Page405-a+ 65]
 the sixty-four Taṇḍāns and sixteen Nālpādies had to be
@@ -63166,8 +63166,8 @@ as Kāṇikkārs, Mutuvas, Mala Veṭas, Pulayas, Kura-
 vas, Nāyāṭis, Malayarayas, Malayaṭis, Malap-
 paṇḍāras, Malayūrālis, Mutuvans Pullāṭis etc. are
 said to have belonged to this group. They worshipped
-several things such as stone, banyan tree, elengi tree,
-Asclepia tree, Nīm tree Terminatia Bellarica, Borassus
+several things such as stone, banyan tree, {{elenji->elengi||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} tree,
+{{asclapia tree,->Asclepia tree,||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} Nīm tree Terminatia Bellarica, Borassus
 flabelliformis, cassia fistula, Ghosts, thunder, rain, the
 sun etc. They worshipped good ghosts for welfare, and
 bad ghosts to avoid misfortunes. They had images of
@@ -63379,7 +63379,7 @@ Prahlāda as their judge. The decision of Prahlāda was
 [Page407-a+ 64]
 that the Brahmin was the nobler of the two. Because
 Prahlāda said the truth Sudhanvā did not kill Viro-
-cana. But Virocana had to wash the feet of Sudhanvā
+cana. But Virocana had to wash the {{lfeet of Sudhanvā->feet of Sudhanvā||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 in the presence of Keśinī, feet Sudhanvā married
 Keśinī in the presence of Virocana. (M.B. Udyoga
 Parva, Chapter 35).
@@ -64646,8 +64646,8 @@ this Asura confronted Mālyavān and was killed. (Padma
 Purāṇa; Part IV, Chapter 13).
 <LEND>
 
-<L>3579<pc>414-a<k1>कोलसव्रूप<k2>कोलसव्रूप
-KOLASAVRŪPA¦ (KOLATTUNĀḌU). After the decline
+<L>3579<pc>414-a<k1>कोलस्वरूप<k2>कोलस्वरूप
+{{KOLASVRŪPA->KOLASVARŪPA||20160512|Dr. Dhaval Patel|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/295|The description has svarUpa, whereas headword has svrUpa.}}¦ (KOLATTUNĀḌU). After the decline
 of the second Cera empire in Kerala, several royal
 families such as Perumpaṭappu, Neḍuvirippu, Kolasva-
 rūpa, Veṇāṭu etc. came into power. Some details regard-
@@ -64806,7 +64806,7 @@ third recurring thousand begins in A.D. 825, under the
 name Kollavarṣa.
 <div n="NI"/>Princent, Buchanan and Burnell are the three memo-
 rable western scholars who have expressed their
-opinions about Kollavarṣa. Pṛincent connected
+opinions about Kollavarṣa. Princent connected
 [Page415-b+ 63]
 Kollavarṣa with Paraśurāma. Buchanan said that
 the Malayālees have a recurring of every millennium.
@@ -64956,7 +64956,7 @@ KOṬṬUVĀ¦. (Yawning, Gape). In Devī Bhāgavata,
 Skandha 6, there is a story explaining how the living
 beings began to yawn. After getting boons from
 Brahmā, Vṛttrāsura swallowed Indra. The Devas were
-filled with fear and approaching Brhaspati they re-
+filled with {{fea->fear||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} and approaching Brhaspati they re-
 presented their grievance. According to the instruction
 of Bṛhaspati the Devas caused Vṛttrāsura to gape.
 After opening the mouth he found it difficult to shut,
@@ -65051,7 +65051,7 @@ KRATHA VIII¦. Name of a son of Dhṛtarāṣṭra. (M.B.
 <LEND>
 
 <L>3611<pc>416-b<k1>क्राथ<k2>क्राथ<h>I
-KRĀTHA I¦. A famous King in Ancient India. The
+KRĀTHA I¦. A {{mous->famous||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} King in Ancient India. The
 following details about this King are found found
 in the Mahābhārata.
 <div n="NI"/>(1) He was the rebirth of an Asura called Rāhu,
@@ -65331,7 +65331,7 @@ Now I understand that it is wrong.” Jamadagni pardon-
 ed him and said: “But you have to appease the anger
 of the Manes”. The Manes cursed him that he would
 have to take birth as a mongoose. But he was given
-remission that he would be liberated from the curse,
+{{remissiom->remission||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} that he would be liberated from the curse,
 when he narrated the story of the Brahmin Uñcchavṛtti
 at the palace of Dharma in the presence of Śrī Kṛṣṇa.
 Thus Krodha regained his former form.
@@ -66759,7 +66759,7 @@ will cry as we women cry now.” (Strī Parva, Chapter
 25).
 <div n="NI"/>The curse of Gāndhārī that the Yādava dynasty would
 be annihilated after thirtysix years was fulfilled. In the
-thirty-sixth year another curse also befell the dynasty
+{{thirtysixth->thirty-sixth||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} year another curse also befell the dynasty
 which contributed further to its annihilation.
 <div n="NI"/>(2) {%Curse of the sages.%} The sages Viśvāmitra, Kaṇva
 and Nārada came to Dvārakā once. Some Yādavas
@@ -67899,7 +67899,7 @@ hungry, and from his angry face emerged the Rākṣasa
 called Heti. From his hunger emerged the Yakṣa called
 Praheti. The Rākṣasa turned out to be an unrighteous
 being, and the Yakṣa a righteous person. Heti married
-Bhayā, daughter of Kāla, and a son Vidyutkeśa was born
+Bhayā, {{daugher of Kāla->daughter of Kāla||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}, and a son Vidyutkeśa was born
 to them, who wedded Sālakaṭaṅkā, daughter of Sandhyā.
 To them were born a child, whom they forsook in
 the valley of mountain Manthara and went their own.
@@ -68850,7 +68850,7 @@ KUMUDA VIII¦. There are four mountains supporting
 Mahāmeru on its four sides, and Kumuda is one of those
 four mountains, Mandara, Merumandara and Supārśva
 being the other three. According to the 8th Skandha
-of the Devī Bhāgavata there are other twenty mountains
+of the Devī Bhāgavata there are other {{tweny->twenty||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} mountains
 on the four sides of Mahāmeru, viz. Kuraṅga, Kuraga,
 Kuśumbha, Vikaṅkata, Trikūṭa, Śiśira, Pataṅga,
 Rucaka, Nīla, Niṣadha, Śitivāsa, Kapila, Śaṅkha,
@@ -69037,7 +69037,7 @@ the Indians. (Bhīṣma Parva, Chapter 9, Verse 21).
 <LEND>
 
 <L>3846<pc>441-b<k1>कुण्डली<k2>कुण्डली<h>III
-KUṆḌALĪ III¦. A son of Dhṛtarāṣṭra, also known as
+KUṆḌALĪ III¦. A son of Dhṛtarāṣṭra, also {{kuown->known||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} as
 Kuṇḍāśī. He was killed by Bhīma. (Bhīṣma. Parva,
 Chapter 96, Verse 24).
 <LEND>
@@ -69384,7 +69384,7 @@ rāṣṭra and Gāndhārī performed penance in the forest
 near the Gaṅgā, taking food only once in a month.
 The three of them died there in a wild fire. (Āśrama-
 vāsika Parva, Chapter 37, Verse 31). Their relations
-immersed their bones in the Gaṅgā and performed the
+{{inmersed->immersed||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} their bones in the Gaṅgā and performed the
 necessary obsequies. (Strī, Śānti, Āśramavāsika and
 Āśvamedhika Parvans).
 <div n="NI"/>10) {%Kuntī in Devaloka.%} Kuntī, Mādrī and Pāṇḍu
@@ -70986,7 +70986,7 @@ the action of his brother taking the vegetables without
 his permission as an act of theft. Cutting the hands of
 the culprit was the punishment accorded by the King
 at that time to the offender. Śaṅkha sent Likhita to the
-King. The King received the sage respectfully and gave
+King. The King received the sage {{respecifully->respectfully||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} and gave
 him a seat. The sage then told him all that had happen-
 ed and then Sudyumna ordered the hands of Likhita to
 be cut off. Blood was oozing from his hands when
@@ -71102,7 +71102,7 @@ nated from Java. The voice of Indonesia, a government
 organ, published once a purāṇic story relating to the
 origin of the script. Lipi came into being in 78 A.D.
 Ajaśikha, a saint among the Buddhists, was the originator
-of the lipi. He had two disciples named Dora and
+of the lipi. {{He had lwo disciples->He had two disciples||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} named Dora and
 Sempādā. All the three went and stayed in a village in
 the valley of the mountains of Konṭaṅg. The country
 of Menrāṅgkāmanāl was then ruled by a King called
@@ -71308,7 +71308,7 @@ Chapter 46, Śalya Parva).
 <LEND>
 
 <L>4011<pc>455-a<k1>लोहितारणी<k2>लोहितारणी
-LOHITĀRAṆĪ¦. A river of Purāṇic fame of ancient India
+{{LOHITĀRANĪ->LOHITĀRAṆĪ||20160315|Jim Funderburk|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/252|lohitAraRI Confirmed by inm,mw,pw}}¦. A river of Purāṇic fame of ancient India
 (Śloka 18, Chapter 9, Bhīṣma Parva, M.B.).
 <LEND>
 
@@ -72590,7 +72590,7 @@ MAHĀKĀYĀ¦. A woman follower of Lord Subrahmaṇya
 <LEND>
 
 <L>4122<pc>462-b<k1>महाक्रौञ्च<k2>महाक्रौञ्च
-MAHĀKRAUÑCA¦. A mountain in the Krauñca island
+MAHĀKRAUÑCA¦. A {{montain->mountain||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} in the Krauñca island
 (M.B. Bhīṣma Parva, Chapter 12, Verse 7).
 <LEND>
 
@@ -73930,7 +73930,7 @@ emblem of Viṣṇu flew on the back of the kite to the
 house of Rūpiṇikā and addressing Rūpiṇikā in private
 said, “I am Viṣṇu. I have come to you for a
 union because you are virtuous”. Hearing that Rūpiṇikā
-respectfully surrendered herself to him. Before dawn
+{{respectully->respectfully||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} surrendered herself to him. Before dawn
 Lohajaṅgha left the house and flew back to the desert-
 ed place. Rūpiṇikā felt herself to be a goddess and
 did not speak to anybody in the morning. The mother
@@ -75086,7 +75086,7 @@ ing penance.
 <LEND>
 
 <L>4311<pc>477-a<k1>मण्डूक<k2>मण्डूक
-MAṆḌŪKA¦. A class of horse. These high-class horses
+MAṆḌŪKA¦. A class of horse. These {{highclass->high-class||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} horses
 helped Arjuna in his campaign of victory. (Śloka 6,
 Chapter 28, Sabhā Parva).
 <LEND>
@@ -75569,7 +75569,7 @@ Mandara. (Śloka 5, Chapter 139. Vana Parva).
 <LEND>
 
 <L>4351<pc>480-a<k1>मणिवट्टप्पार<k2>मणिवट्टप्पार
-MAṆIVAṬṬAPPĀRA¦. A rock of Purāṇic fame. Rāvaṇa
+{{MAṄIVAṬṬAPPĀRA->MAṆIVAṬṬAPPĀRA||20160112|Dr. Dhaval Patel|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/189|Ni}}¦. A rock of Purāṇic fame. Rāvaṇa
 spent one night on this rock with Rambhā. Rambhā
 was going to her lover Nalakūbara one night alone and
 Rāvaṇa seeing her on the way carried her away to
@@ -75980,8 +75980,8 @@ fourteen Manus. The life span of each Manu is called
 a “Manvantaram”.
 <div n="NI"/>There are seventy one Caturyugas in each Manvantara.
 The four yugas namely Kṛtayuga, Tretāyuga, Dvāpara-
-yuga and Kaliyuga make up one Caturyuga. At the end
-of seventy-one such Caturyugas, that is, at the end of
+yuga and {{Kaliyuga make np->Kaliyuga make up||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} one Caturyuga. At the end
+of {{seventyone such Caturyugas->seventy-one such Caturyugas||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}, that is, at the end of
 every two hundred and eightyfour (71 × 4) yugas, a
 Manu completes his life-span. Along with that, the
 Devas who were born at the time of the birth of that
@@ -76303,7 +76303,7 @@ Ariṣṭa, Karūṣa and Prṣadhra are the sons of Vaivas-
 vata Manu. (Viṣṇu Purāṇa, Part 8, Chapter 1).
 <div n="NI"/>(iv) Ten sons were born to this Manu who were Vena,
 Dhṛṣṇu, Nariṣyanta, Nābhāga, Ikṣvāku, Kārūṣa,
-Śaryāti, Ilā, Pṛṣadhra, and Nābhāgāriṣṭa. (M.B. Ādi
+Śaryāti, {{lla->Ilā||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}, Pṛṣadhra, and Nābhāgāriṣṭa. (M.B. Ādi
 Parva, Chapter 75, Verse 15).
 <div n="NI"/>(v) Mahāviṣṇu incarnated as Matsya for the sake of
 Vaivasvata Manu. (M.B. Vana Parva, Chapter 187).
@@ -76968,7 +76968,7 @@ Vana Parva).
 
 <L>4406<pc>489-a<k1>मार्कण्डेयपुराण<k2>मार्कण्डेयपुराण
 MĀRKAṆḌEYAPURĀṆA¦. One of the eighteen
-Purāṇas. The number of granthas in it is nine thousand.
+Purāṇas. The number of granthas in it is {{ninethousand->nine thousand||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}.
 It contains a critical study of Dharma and Adharma.
 It is considered to be very good to give this Purāṇa as
 [Page489-b+ 65]
@@ -77375,7 +77375,7 @@ twins and a crab respectively and the months were so
 called Mithunam (twins) and Karkaṭakam (crab).
 <div n="NI"/>2). {%English months.%}
 <div n="NI"/>i) January has come from the word Janus, the name of
-a Roman devatā. Janus is twin-faced, one facing the front
+a Roman devatā. Janus is {{twinfaced->twin-faced||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}, one facing the front
 and the other back.
 <div n="NI"/>ii) February means ‘to purify’ and the festival of purifi-
 cation of the Romans is conducted in that month.
@@ -77912,7 +77912,7 @@ shelter from Mahāviṣṇu. Viṣṇu offered shelter to Maya
 and so he built a mansion called “Sudharmā” for all
 the Devas. It was a building of inexpressible beauty and
 rare architectural workmanship. The Asuras who
-became angry with Maya for his alliance with the Devas
+became angry with Maya for his {{allianee->alliance||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} with the Devas
 made preparations to attack him. Alarmed at it, Maya
 fled southwards with his family and reached Vindhya.
 There he built a lovely mansion and settled down in it.
@@ -78306,7 +78306,7 @@ himself. I am Śiva also. We appear separate. Your hus-
 band Jalandhara has been killed in the battle. Join with
 me.”
 <div n="NI"/>Vṛndā got angry. She cursed Viṣṇu ; she said, “You
-cheated me by pretending to be an ascetic. Let your
+cheated me by {{pretendiug->pretending||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} to be an ascetic. Let your
 wife also be once cheated by a false ascetic.” The
 cursed Viṣṇu disappeared and Vṛndā started penance.
 Many Gandharva ladies came with temptations to dis-
@@ -80109,7 +80109,7 @@ When she regained her consciousness she started
 practising austerities sitting in a temple devoted to
 Gaurī, wife of Śiva. She meditated on her husband
 Muktāphalaketu in his life on earth and performed
-penance to propitiate Śiva. By the grace of Śiva
+{{penance to propitate Śiva. By the grace of Śiva->penance to propitiate Śiva. By the grace of Śiva||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 Muktāphalaketu got his original life and he married
 Padmāvatī and led a happy married life. (Taraṅga 2,
 Padmāvatīlambaka, Kathāsaritsāgara.)
@@ -80375,7 +80375,7 @@ also three doṣas (fallacies).
 and Jñeya (the object of knowledge) are the three
 puṭikās. Subject, predicate and object are also three
 puṭikās.
-<div n="NI"/>26) {%Tṛipuras.%} The three demons who always formed
+<div n="NI"/>26) {%Tripuras.%} The three demons who always formed
 a group are Tārakākṣa, Kamalākṣa and Vidyunmālī.
 <div n="NI"/>27) {%Tribhuvana.%} Svarga (heaven), Bhūmi, (earth) and
 Pātāla (Netherworld) are the three bhuvanas. (worlds).
@@ -81780,7 +81780,7 @@ ingly under the supervision of Nala, Rāma's bridge of
 rock was completed and Śrī Rāma and the army of
 monkeys reached Laṅkā by walking over this bridge
 (Vālmīki Rāmāyaṇa, Yuddha Kāṇḍa, Sarga 22).
-<div n="NI"/>In the battle between Rāma and Rāvaṇa, Nala fought
+<div n="NI"/>In the battle {{hetween->between||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} Rāma and Rāvaṇa, Nala fought
 with the giant Tuṇḍaka. (M.B. Vana Parva, Chapter
 285, Stanza 9).
 <LEND>
@@ -81898,7 +81898,7 @@ Purāṇas having some association with four
 <div n="NI"/>1) {%Four distances.%} In the case of an elephant one must
 keep a distance of 1000 kols, a horse 100 kols,
 [Page520-b+ 65]
-horned animals 10 kols, evil people, unlimited number
+horned animals 10 kols, evil people, {{nuli mited->unlimited||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} number
 of kols. (1 kol is equal to a metre).
 <div n="NI"/>2) {%Four Adhikārins.%} Manda (the very ordinary),
 Madhyama (medium standard), Uttama (best) and
@@ -81925,7 +81925,7 @@ receiving bribes, engaging in trades, service of Śūdras
 and uttering lies.
 <div n="NI"/>8) {%Abhinayas Four. (Acting).%} Āṅgikam (where gestures
 and bodily actions are used to convey ideas). Sāttvika
-Subjective feelings expressed by perspiration etc.
+Subjective feelings expressed by {{perpiration->perspiration||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} etc.
 Āhāryam (extraneous), Vācikam (by words of mouth).
 <div n="NI"/>9) {%Abhyāsaviṣayas Four.%} (Subjects for practice and
 training). Vinaya (humility), Damana (control of
@@ -82657,7 +82657,7 @@ the devas, Nara and Nārāyaṇa took sides with the
 devas, and fought against the asuras as a consequence
 of which the asuras were defeated. In Mahābhārata,
 Ādi Parva, Chapter 19, Stanza 31, it is stated that
-from that day onwards Indra entrusted the keeping
+from that day {{ownwards Indra->onwards Indra||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} entrusted the keeping
 of the celestial Nectar with the hermit named Nara.
 <div n="NI"/>4) {%Dambhodbhava brought under control.%} See under
 Dambhodbhava).
@@ -82884,7 +82884,7 @@ pyre. (Bhāgavata, 7th Skandha).
 [Page527-a+ 65]
 <div n="NI"/>(ii) {%Son of Kalāvatī.%} There lived in Kānyakubja the
 emperor called Drumila. He, along with his wife
-Kalāvatī, performed penance on the banks of the Gaṅgā
+Kalāvatī, performed {{penance on theb anks of the Gaṅgā->penance on the banks of the Gaṅgā||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 for an offspring. Kalāvatī pleased Kaśyapa, by her
 worship and with his blessing she became pregnant.
 Drumila, who in the meantime had renounced every-
@@ -83480,7 +83480,7 @@ In some versions it is stated that Nārada himself gave
 them liberation from the curse.
 <div n="NI"/>It was this King, who was the father of the sixteen
 thousand damsels, who took birth again as Narakāsura.
-Those sixteen thousand damsels who had been born as
+Those sixteen thousand {{damels who had been born->damsels who had been born||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} as
 princesses in different places were taken captives by
 Narakāsura and were kept in Audaka. (Bhāgavata,
 [Page531-b+ 65]
@@ -83610,7 +83610,7 @@ extra-ordinarily beautiful girl. (For detailed story see
 under Kaliṅgasenā). That child was named Madana-
 mañcukā. Even in infancy she was surrounded by a halo
 of unearthly beauty. Hearing of this child, Vāsavadattā
-brought Kaliṅgasenā and the infant to the palace. To
+brought Kaliṅgasenā and {{tbe infant to->the infant to||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} the palace. To
 the wonder of everybody, the infants looked at each
 other and they were not satisfied how soever long they
 looked at each other. The king and his wives under-
@@ -83788,7 +83788,7 @@ Droṇa Parva comprising of Chapters 193-220.
 <L>4767<pc>533-a<k1>नारायणवर्ममन्त्र<k2>नारायणवर्ममन्त्र
 NĀRĀYAṆAVARMAMANTRA¦. Imparted by Viśva-
 rūpa, son of Tvaṣṭā, to Indra, this mantra is competent
-to destroy enemies. He who desires to chant this mantra
+to destroy enemies. He who {{dasires->desires||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} to chant this mantra
 should do so silently after having first washed his hands
 and feet and holding Kuśa grass in his hands with face
 [Page533-b+ 64]
@@ -83990,7 +83990,7 @@ uncle at Mikavil Mikaccerivīṭṭil—an expert in the game
 of dice—to study the art. There he spent a night with
 his uncle's daughter Tumpolārcca, who became preg-
 nant by him. Though people ridiculed her at this
-development Āromal Cekavar took her as his wife when
+development Āromal {{cekavar took her as->Cekavar took her as||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} his wife when
 she had delivered his child. Āromal Cekavar had also
 another wife called Kuñcuṇṇūli of Ālattūr house.
 <div n="NI"/>With regard to the puttiriyaṅkam, Aromar as the Cekavar
@@ -84377,7 +84377,7 @@ white ambrosia emanating from the moon. After
 that saying to yourself ‘I am Viṣṇu himself
 reborn”, utter the twelve-syllabled mantra or spell.
 Place heart, head, turban and weapon respectively on
-chest, head, hind part of the lock of hair and Netra (eye).
+chest, head, {{hindpart->hind part||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} of the lock of hair and Netra {{(eye)->(eye).||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 Place weapons in both hands. After this your body will
 become divine. This placing of the individual soul
 should be repeated in the same way with Deva (god)
@@ -84609,7 +84609,7 @@ Parva, Chapter 31, Verse 25).
 <LEND>
 
 <L>4815<pc>538-b<k1>नील<k2>नील<h>V
-NĪLA V¦. A famous king in northern Pāñcāla. The
+NĪLA V¦. A famous king in {{nothern->northern||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} Pāñcāla. The
 Purāṇas refer to sixteen famous kings of this royal dy-
 nasty from Nīla to Pṛṣata.
 <LEND>
@@ -85011,7 +85011,7 @@ of lifting children came there with a lean child. She re-
 placed Dharmiṣṭhā's child with the lean one and
 returned with it to the Śālobharaparvata where her
 blind husband asked her what she had brought for his
-food. She told him about the changeling child with her
+food. She told him about the {{changelling->changeling||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} child with her
 when he said as follows “Return the child at once to
 where it was found. The child's father is a great man of
 knowledge and wisdom and when he hears about your
@@ -85227,13 +85227,13 @@ NIṢṬHŪRIKA¦. A nāga born in the Kaśyapa dynasty.
 NIŚUMBHA I¦. An asura. Two of the sons of Kaśyapa
 Prajāpati by his wife. Diti became notorious fellows
 called Śumbha and Niśumbha. They were born and
-brought up in Pātāla. But as young men they came to
+brought up in Pātāla. But as young men {{thay came->they came||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} to
 the earth and began rigorous tapas taking neither food
 nor drink. After ten thousand years Brahmā appeared
 and asked them to choose their boons. They requested
 for eternity, deathlessness. But, Brahmā refused to
 grant that boon. Then they thought of another boon,
-which would in effect be as good as the first one; they
+which would in effect be as {{goodas->good as||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} the first one; they
 wanted death to come, but to come in a manner im-
 possible to happen. So, they requested Brahmā as
 follows: “We shall not meet with death at the hands
@@ -86860,7 +86860,7 @@ whether he be man or woman, young or old, would
 become intoxicated with vigour. There is a story
 behind Pāñcālika obtaining this boon:—
 <div n="NI"/>When Satī who was insulted at the Dakṣayāga was
-consumed by fire a bereaved Śiva sat inactive and
+{{cousumed->consumed||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} by fire a bereaved Śiva sat inactive and
 moody at a lonely place. When this continued for a
 long time Kāmadeva (god of love) at the request of
 the other devas sent arrows against him and made him
@@ -88441,7 +88441,7 @@ game, Duryodhana showed obstinate reluctance to part
 with even five pin-points of land in favour of the
 Pāṇḍavas. A peace mission of Śrī Kṛṣṇa from the
 Pāṇḍavas to avoid a war and settle matters amicably to
-Dhṛtarāṣṭra failed and the stage was set for a great
+Dhṛtarāṣṭra failed and the stage was {{set for a grea->set for a great||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 battle between the Pāṇḍavas and the Kauravas.
 <div n="NI"/>4) {%Ascension to Heaven.%} A great and grim battle was
 fought at Kurukṣetra between the Pāṇḍavas and the
@@ -89115,7 +89115,7 @@ your father. Every one has to suffer the result of his
 own deeds. Anger destroys the fame and austerity which
 one has attained by years of toil. Therefore abandon
 your anger and wind up your Yāga.”
-<div n="NI"/>Parāśara accepted the advice of his grandfather.
+<div n="NI"/>Parāśara accepted the {{abvice->advice||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} of his grandfather.
 Vasiṣṭha was pleased with his grandson and at that
 time Pulastyamaharṣi son of Brahmā also came there.
 Vasiṣṭha gave arghya (water and flowers) and received
@@ -89227,7 +89227,7 @@ asuras (demons) acquired strength and attacked the
 devas. The devas complained to Śiva. Śiva called
 Paraśurāma and asked him to fight with and defeat
 [Page569-a+ 64]
-the demons. Paraśurāma was without weapons and he
+the {{semdon. Paraśurāma was without->demons. Paraśurāma was without||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} weapons and he
 asked Śiva how he could go and fight the demons
 without weapons. Śiva said: “Go with my blessings
 end you will kill your foes.” Para urāma did not wait
@@ -89978,7 +89978,7 @@ came and the king took her to his palace in a decorated
 palanquin followed by his retinue. The king took her
 to a secret chamber and stayed with her allowing no-
 body to enter the room. The chief minister came to
-the palace and enquired what was happening there and
+the palace and {{enqired->enquired||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} what was happening there and
 the maidens attending on the queen said that it was
 strange that no water was allowed inside the room.
 Then the minister arranged a garden with beautiful
@@ -90581,7 +90581,7 @@ into the fire. Agnideva then appeared before him and
 blessed him thus: “Oh Rambha, you will get a mighty
 son of the woman you love.” Rambha stopped his
 penance and returned home with the boon. On the way
-he saw a beautiful she-buffalo and passion rose in him
+he saw a {{beautlful she-buffalo->beautiful she-buffalo||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} and passion rose in him
 and he made contacts with the buffalo. The buffalo be-
 came pregnant and in due course delivered a child
 which later on became the notorious Mahiṣāsura. In
@@ -91240,7 +91240,7 @@ died. The three sons went to a place named Rājagṛha
 and studied there. The three were very poor and they
 went from there to perform penance to propitiate
 Subrahmaṇya (Kumārasvāmī). On their way they
-entered the house of a brahmin named Bhojika living
+entered the house of a brahmin named {{Bhojika livtng->Bhojika living||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 on the sea-coast. Bhojika had three daughters and the
 brahmin after knowing all details about them gave his
 daughters in marriage to them along with all his wealth.
@@ -91424,7 +91424,7 @@ Nambūtiri. Of these eighteen were scholars in Sanskrit
 and the nineteenth, Punam Nambūtiri was a vernacular
 poet and so the then zamorin gave only half a unit
 value to the vernacular member and thus named the
-assembly as a company of eighteen and a half members.
+{{assemby->assembly||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} as a company of eighteen and a half members.
 There is another explanation given to the word
 ‘arakkavi’. ‘Ara’ means ‘half; but modern pandits say
 that ‘ara’ was a prefix to show a sign of royalty as is
@@ -91449,7 +91449,7 @@ in the family of these Kavis after their death.
 <LEND>
 
 <L>5104<pc>584-a<k1>पतिव्रतामाहात्म्यपर्व<k2>पतिव्रतामाहात्म्यपर्व
-PATIVRATĀMĀHĀTMYAPARVA¦. A subsidiary Parva
+{{PATIVRATĀMĀHATMYAPARVA->PATIVRATĀMĀHĀTMYAPARVA||20170912||https://github.com/sanskrit-lexicon/CORRECTIONS/issues/410|}}¦. A subsidiary Parva
 of Vana Parva of Mahābhārata. This comprises six
 chapters commencing from Chapter 293 of Vana Parva.
 <LEND>
@@ -91602,7 +91602,7 @@ thericum Tuberosum) (3) Karuka (Anantā—Bent grass)
 (4) Nilappana (Tālamūlika—Curculigo Orchioides)
 (5) Kayyanya (Bhṛṅgarāja—Trailing Eclipta) (6)
 Viṣṇukrānti (Kṛṣṇakrānti—Clikoria Ternatea) (7)
-Cherupūla (Illecebrum lanatum) (8) Tirutāli (Śrīhas-
+Cherupūla ({{Illecobrum->Illecebrum||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} lanatum) (8) Tirutāli (Śrīhas-
 tinī—Asparagus Racemosus) (9) Uliñja (The smooth-
 leaved heart-pea “Cardiopermum Halicacabum”)
 (10) Mukkūṭṭi (Gaṇḍakāli—Sensitive plant).
@@ -92290,7 +92290,7 @@ should be its half and the thickness equal to that is
 the breadth. The exact place where the idol is fixed of
 called Mekhalā and the hole in the mekhalā should
 [Page589-a+ 65]
-slightly slant towards the north. The pipe (exit hole for
+slightly slant towards the north. The pipe ({{exithole->exit hole||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} for
 the water to flow out) called Praṇāla should be as
 wide as a fourth part of the area of the pīṭha. For a
 praṇāla of a Śiva temple the length of the same should
@@ -93105,7 +93105,7 @@ born to Antardhāna of his wife Śikhaṇḍinī. Dhiṣaṇā
 born of the family of Agni became the wife of Havir-
 dhāna and they got six sons named Prācīnabarhis,
 Śukra, Gaya, Kṛṣṇa, Vraja and Ajina. Of these Prācīna-
-barhis became a great Prajāpati. He carpeted the world
+barhis became a great Prajāpati. He {{carpetted->carpeted||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} the world
 with darbha grass with its head turned towards the
 east and thus got the name (Prācī = east; barhis = bed
 of Kuśa grass) Prācīnabarhis. He performed great
@@ -93683,7 +93683,7 @@ arrows were sticking to it one above another. The arr-
 ows looked like serpents and the gruesome sight roused
 Prahlāda's anger. Near that tree sat two ascetics wear-
 [Page597-b+ 65]
-ing the hide of Kṛṣṇa deer and matted hair on their
+ing the hide of Kṛṣṇa deer and matted {{hair on thei->hair on their||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 heads. By their side were two divine bows, Śārṅga and
 Ajagava with two never-empty quivers. Prahlāda mis-
 took them for two fake sannyāsins and therefore question-
@@ -93772,7 +93772,7 @@ help of Śukrācārya the defeat of the devas was sure.
 They feared that they might even be compelled to flee
 from Svargaloka. How could the daityas under the
 shield of the mighty Sukra be destroyed? That was the
-worrying thought of the devas.
+{{worrrying thought->worrying thought||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} of the devas.
 <div n="NI"/>They were thus worrying about this when Śukrācārya
 went to do penance for attaining more power. The
 daityas awaited the return of their ācārya. In the mean-
@@ -94018,7 +94018,7 @@ forms, the visible and the invisible and also a third
 imaginary one, time. The sages call Puruṣa the Sūkṣma-
 prakṛti (The subtle all-pervading spirit, the supreme
 soul). This Sūkṣmaprakṛti which cannot be measured
-by any unit of measure, is not attached to anything, is
+by any unit of measure, is not attached to {{anyhing->anything||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}, is
 imperishable, is without decrepitude, is immovable and
 is without the senses of sound, touch smell or form.
 This Prakṛti endowed with the three guṇas, without
@@ -95053,7 +95053,7 @@ is called Sthitasthāpana.
 <div n="NI"/>4) {%Utthāpana.%} Taking the idol out from the platform
 and refixing it, is called Utthāpana.
 <div n="NI"/>5) {%Āsthāpana.%} A pratiṣṭhā in which after the fixation
-learned priests conduct purification ceremonies, is called
+learned priests {{eonduct->conduct||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} purification ceremonies, is called
 Āsthāpana.
 <LEND>
 
@@ -95449,7 +95449,7 @@ Savana, Putra and Jyotiṣmān. Of these Jyotiṣmān was
 really possessing jyotis (brilliance). All the sons,
 Medhas, Agnibāhū and Putra, were interested in the
 practice of yoga and were aware of their previous births.
-Priyavrata distributed seven islands to seven of his sons
+Priyavrata {{disributed->distributed||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} seven islands to seven of his sons
 as follows:
 <div n="NI"/>Jambūdvīpa to Agnīdhra; Plakṣadvīpa to Medhātithi;
 Śālmalīdvīpa to Vapuṣmān; Kuśadvīpa to Jyotiṣmān;
@@ -96880,7 +96880,7 @@ Gandharva lady Purañjanī. She had innumerable girl
 companions and her castle was guarded by a five-hooded
 cobra called Prajāgiri.
 <div n="NI"/>Purañjanī fell in love with Purañjana at first sight
-and their greetings and subsequent talks ended in their
+and their greetings and {{subsquent->subsequent||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} talks ended in their
 marriage. Thus Purañjana became the husband of
 Purañjanī and they lived happily an erotic life for a
 hundred years. Then one day the king went for hunting
@@ -97000,7 +97000,7 @@ his disciple Maitreya by sage Parāśara. Since
 there is a reference in it to the Maurya dynasty it is to
 be surmised that this was composed in the first or second
 century A.D. The narrator himself states thus:—
-“Vyāsa an adept in the composition of Purāṇas composed
+“Vyāsa an adept in the {{compositon->composition||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} of Purāṇas composed
 this Purāṇasaṃhitā with ākhyānas, Upākhyānas, gāthās
 and Kalpanirṇayas. A Sūta named Romaharṣaṇa was
 Vyāsa's chief disciple. The broad-minded Vyāsa gave
@@ -97488,7 +97488,7 @@ end by the end of sixty years. That celestial maiden
 would remain then with you for one Manvantara.”
 (Chapter 12, Bhāga 3, Padma Purāṇa).
 <div n="NI"/>Purūravas used to visit Indra daily. One day while he
-was going through air well-armed with a bow and
+was going through air {{wellarmed->well-armed||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} with a bow and
 arrows he saw a demon named Keśī carrying away
 by force Urvaśī and Citralekhā and after defeating
 Keśī in a fight recovered the nymphs and gave them
@@ -98200,7 +98200,7 @@ She entered Gokula in the form of a bird. (Harivaṃśa,
 Chapter 2, Verse 6).
 <div n="NI"/>(iii) Pūtanā was the sister of Kaṃsa and the wife of
 Ghaṭodara. (Brahmavaivarta Purāṇa).
-<div n="NI"/>2) {%Pūrvajanma (previous birth).%}
+<div n="NI"/>2) {%{{Pūrvajanma (previour birth).->Pūrvajanma (previous birth).||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}%}
 <div n="NI"/>(i) Pūtanā in her previous birth was born as the
 daughter of Mahābali bearing the name Ratnamālā.
 When Vāmana appeared before Mahābali during the
@@ -99179,7 +99179,7 @@ will desire to have sons by Devas, and when she prays
 to you, you should favour her with this Nara as son.
 <div n="NI"/>Devendra raised a legal objection to the above injunc-
 tion of Viṣṇu as follows:—“You, who incarnated your-
-self as Rāma in the twenty-seventh yuga of the last
+self as Rāma in the {{twentyseventh->twenty-seventh||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} yuga of the last
 Manvantara for the purpose of killing Rāvaṇa, killed
 my son Bāli. Therefore I do not wish to procreate
 Nara as my son.” To this objection of Indra Viṣṇu
@@ -99441,7 +99441,7 @@ Take this my bow, and shoot with it.”
 <div n="NI"/>Śrī Rāma took hold of the bow and bent it easily and
 fixing an arrow on it asked Paraśurāma to point out the
 target for it. As Paraśurāma feared that if the arrow
-was sent, it might crush the whole universe, he asked
+was sent, it might crush the whole {{univese->universe||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}, he asked
 Rāma so choose the result of his (Paraśurāma's) tapas
 as target for the arrow. Both the bow and the arrow
 were of Viṣṇu's power. That power as well as his own
@@ -99515,7 +99515,7 @@ round Sītā's neck. Taking leave of Agastya, Rāma and
 others went to the Daṇḍaka forest. It was on a high peak
 of Mount Mahākrauñca in the forest that Jaṭāyu,
 brother of Sampāti and a very close friend of Rāma
-lived. Rāma and Jaṭāyu renewed their old friendship and
+lived. Rāma and Jaṭāyu renewed their old {{frindship->friendship||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} and
 decided to be of mutual service in future. After that
 Rāma and others rested themselves on the banks of
 the near-by Godāvarī.
@@ -100642,8 +100642,8 @@ authorship of it also is ascribed to Vālmīki. Most of
 the Rāmāyaṇas like Vāsiṣṭhottararāmāyaṇa, Sītāvijaya,
 Adbhutarāmāyaṇa, Adbhutottararāmāyaṇa etc. found
 in different parts of India are believed to have been
-written by Vālmīki. Adbhutarāmāyaṇa is composed of
-twenty-seven cantos. According to this Rāmāyaṇa, it
+written by Vālmīki. {{Adbhutarāmāyaṇa is composd of->Adbhutarāmāyaṇa is composed of||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
+{{twentyseven->twenty-seven||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} cantos. According to this Rāmāyaṇa, it
 was Sītā, who killed Rāvaṇa of ten heads. There is an-
 other Rāmāyaṇa in Sanskrit called Adhyātma-Rāmāyaṇa.
 It is a poem separated from Brahmāṇḍapurāṇa. It is
@@ -101147,7 +101147,7 @@ called Sandhyā was his next creation. As soon as she was
 born, seeing her exquisite beauty Brahmā and the prajā-
 patis jumped to their feet. All of them thought in the
 same way. While the court of Brahmā was in such a
-perplexed confusion, an extremely handsome person
+perplexed confusion, an {{extremly->extremely||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} handsome person
 emerged from his mind. Fish was the symbol on his
 flag, and he aked Brahmā thus: “Oh father, what
 should I do? Give me a suitable name and you should
@@ -101667,14 +101667,14 @@ At last Ambarīṣa's men met Ṛcīka who was doing tapas
 on Bhṛgutuṅga. Ṛcīka sold his second son, Śunaśśepha
 to Aṃbarīṣa in exchange for the price of 100,000 cows.
 [Page648-a+ 63]
-The king took Śunaśśepha with him and came to Puṣkara-
+The king took Śunaśśepha with him and came to {{Puṣkara->Puṣkaratīrtha||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}-
 tīrtha. There they happened to meet Viśvāmitra.
 Śunaśśepha complained to Viśvāmitra and lamented
 over his ill-fate. Viśvāmitra wished to save him and to
 send one of his own sons in his place with Ambarīṣa.
 But none of his sons was willing to oblige. Viśvāmitra
 cursed them and turned them into eaters of human
-flesh. Then he turned to Śunaśśepha and said:
+flesh. Then he turned to {{Śuna śepha and said —->Śunaśśepha and said||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}:
 <div n="NI"/>“When you stand ready to be sacrificed near the altar,
 offer your prayers to Agni. If you do so, you will attain
 siddhi.” (salvation or mokṣa). He also taught him two
@@ -101829,7 +101829,7 @@ REVATĪ I¦. Wife of Balabhadrarāma. Revata the son of
 over the island Kuśasthalī. Hundred sons beginning with
 Kukudmi, were born to him. As the youngest of all a
 daughter named Revatī was born. At the instruction of
-Brahmā the beautiful Revatī was given in marriage to
+Brahmā the {{beautful->beautiful||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} Revatī was given in marriage to
 Balabhadrarāma. (Bhāgavata, Skandha 10; Devī
 Bhāgavata, Skandha 7).
 <LEND>
@@ -101928,7 +101928,7 @@ dha. See under the word Veda).
 <L>5742<pc>649-b<k1>रिपु<k2>रिपु
 RIPU¦. Grandson of Dhruva. Two sons called Śiṣṭi and
 Bhavya were born to Dhruva by his wife Śambhū.
-Śiṣṭi's wife Succhāyā delivered five sons, i.e. Ripu,
+Śiṣṭi's wife Succhāyā {{deliverd->delivered||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} five sons, i.e. Ripu,
 Ripuñjaya, Vipra, Vṛkala and Vṛkatejas. Cākṣuṣa Manu
 was born as the son of Ripu by his wife Bṛhatī.
 (Viṣṇu Purāṇa, Part 1, Chapter 13).
@@ -102691,7 +102691,7 @@ Araṇya Parva, Chapter 67).
 Damayantī came to know that Nala was living in Ṛtu-
 parṇa's palace, through the messenger Parṇāda. She
 [Page654-a+ 65]
-sent a secret message to Ayodhyā through a Brāhmaṇa
+sent a secret {{mesage->message||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} to Ayodhyā through a Brāhmaṇa
 named Sudeva that her second marriage was fixed for
 the next day and that Ṛtuparṇa should attend the
 ceremony. Ṛtuparṇa started at once with Bāhuka as his
@@ -102902,7 +102902,7 @@ valiant. His name was Tripura. He defeated Devas and
 deva chiefs and became emperor of the asuras. The Devas
 were much grieved because of him. They went to Śiva and
 represented their grievances. Śiva thought for a while,
-how to kill Tripura, and sat with open eyes. This sitting
+how to kill Tripura, and sat with {{open epes->open eyes||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}. This sitting
 continued for a thousand divine years. After this pro-
 longed time Śiva winked his eyes and tears fell down
 from them. The Rudrākṣa tree originated from these
@@ -103530,7 +103530,7 @@ be on the move. (Viṣṇu Purāṇa, Part 1, Chapter 15).
 ŚABALĀŚVA II¦. A King born in the dynasty of King
 Kuru. His father, Avikṣit or Aśvavān was the grand-
 son of King Kuru. Avikṣit had, besides Śabalāśva,
-seven sons called Parīkṣit, Ādirāja, Virāja, Śālmali,
+seven sons {{calied->called||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} Parīkṣit, {{Ādirāja Virāja->Ādirāja, Virāja||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}, Śālmali,
 Uccaiśśravas, Bhaṃgakāra and Jitāri. (Ādi Parva,
 Chapter 94, Verse 52).
 <LEND>
@@ -104877,7 +104877,7 @@ Bāla Kāṇḍa).
 <LEND>
 
 <L>5949<pc>667-a<k1>शैवाल<k2>शैवाल
-ŚAIVĀLA¦. A town in India. There is a reference to it
+{{ŚĀIVĀLA->ŚAIVĀLA||20240120|Andhrabharati|https://github.com/sanskrit-lexicon/csl-devanagari/issues/36|}}¦. A town in India. There is a reference to it
 in Mahābhārata, Bhīṣma Parva, Chapter 52, Verse 18.
 <LEND>
 
@@ -105724,7 +105724,7 @@ Vana Parva, Chapter 84, Stanzas 123 to 125).
 <div n="NI"/>2) {%The importance of Sālagrāma.%} The place Sālagrāma
 is at the origin of river Gaṇḍakī. There are various
 kinds of stone figures which are called Sālagrāmas.
-These Sālagrāmas themselves have originated from
+These Sālagrāmas themselves {{have orginated->have originated||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} from
 portions of Viṣṇu. That is why those stones are used
 for making images of Viṣṇu. There is a story in the
 Devī Bhāgavata, Skandha 9, stating that the derivation
@@ -107917,7 +107917,7 @@ custom for one to take to sannyāsa, irrespective of circum-
 stances, when danger or death threatened one, and that
 is called āpatsannyāsa. Śaṅkara prayed to his mother
 for permission to take to sannyāsa at that moment when
-his end was near, and willy-nilly the mother granted per-
+his end was near, and {{willynilly->willy-nilly||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} the mother granted per-
 mission. All at once the crocodile, which had so unex-
 [Page685-b+ 63]
 pectedly attacked him, disappeared equally unexpectedly.
@@ -107977,7 +107977,7 @@ and mind and which is also entirely different from them’.
 There were certain verses, which the boy recited as
 answer to Śaṅkara's question and each verse ended with
 ‘nityopalabdhisvarūpohamātmā’ (I am the ātman and
-eternal knowledge, consciousness, is its characteristic).
+eternal {{knowledge, consciousess->knowledge, consciousness||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}, is its characteristic).
 The boy's answer pleased Śaṅkara, who took him as a
 disciple of his. The boy was given sannyāsa under
 the name Hastāmalaka the meaning of which word is
@@ -108152,7 +108152,7 @@ too followed her husband in accepting sannyāsa.
 for his mother's death. According to his promise to
 her that he would be by her side at the time of her
 death Śaṅkara returned to Kālaṭi. His mother expired,
-and he made arrangements for cremation. But his rela-
+and he made {{arrangments->arrangements||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} for cremation. But his rela-
 tions did not cooperate with him and argued that it was
 against the injunctions in the Śāstras for a son, who had
 taken to sannyāsa, to perform the cremation etc. of his
@@ -108194,7 +108194,7 @@ have been reputed Vedāntists and noble souls. Jyotir-
 maṭha in Badarikāśrama, Govardhana pīṭha in Jagan-
 nāthapurī, Śāradā pīṭha in Śṛṅgeri and Kāmakoṭipīṭha
 in Kāñcī are the most important of the Śrī Śaṅkara pīṭhas.
-Having thus completed his philosophic mission or object
+Having thus completed his {{philsophic mission->philosophic mission||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} or object
 in life Śaṅkara entered mahāsamādhi at the age of thirty-
 two. Some scholars believe that he disappeared in a
 cave at Kedāra while certain others hold the view that
@@ -108931,7 +108931,7 @@ drank the blood of the asura without allowing it to
 fall on the ground and so it became easy for Śiva to
 kill the asura.
 <div n="NI"/>There is a story in Vāmana Purāṇa, Chapter 56,
-about the birth of the Saptamātṛs, as follows: In
+{{ahout->about||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} the birth of the Saptamātṛs, as follows: In
 olden days a fierce war broke out between the devas
 and the asuras. When the fierce asuras Caṇḍa and
 Muṇḍa were killed the famous asura named Raktabīja
@@ -108979,7 +108979,7 @@ SAPTARṢIS¦. (The seven hermits). A group of hermits.
 There are seven hermits in this group. The Saptarṣis
 in each Manvantara (age of Manu) are different. As
 there are fourteen Manvantaras before a great deluge,
-by that time ninety-eight Saptarṣis will be born and
+by that time {{ninetyeight->ninety-eight||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} Saptarṣis will be born and
 dead. The father of the Saptarṣis in each Manu's age
 will be different. The Saptarṣis of the present Manu's
 age, Marīci, Aṅgiras, Atri, Pulastya, Vasiṣṭha, Pulaha
@@ -110578,7 +110578,7 @@ lakh sons. (Ādi Parva, Chapter 1, Verse 44).
 
 <L>6380<pc>701-a<k1>शातकर्णि<k2>शातकर्णि<h>II
 ŚĀTAKARṆI II¦. Son of King Pūrṇotsaṅga. He ruled
-the country for fifty-six years. (Matsya Purāṇa).
+the country for {{fiftysix->fifty-six||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} years. (Matsya Purāṇa).
 <LEND>
 
 <L>6381<pc>701-a<k1>शताक्षी<k2>शताक्षी
@@ -111876,7 +111876,7 @@ named him Satyavrata. Once a forester came near his
 hut. He sent an arrow at a hog, which ran into the
 hermitage with the arrow sticking on its body. Blood
 was oozing from its wound. The jungle-dweller also
-came into the hut following the hog. Seeing Satya-
+came into the hut {{followlng->following||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} the hog. Seeing Satya-
 vrata the man asked “Where is the hog that I had
 shot?” Satyavrata who knew that killing animals was a
 sin, kept silence to save the beast. Devī was pleased
@@ -111884,7 +111884,7 @@ at the moral courage and truthfulness of Satyavrata. It
 is said that the moment the hog got into the hermitage,
 the Sārasvata syllable ‘Ai’ arose from the tongue of
 Satyavrata. The moment he had pronounced the
-root-sound of Sarasvatī, ‘Ai’, by the grace of Devī, he
+{{rootsound->root-sound||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} of Sarasvatī, ‘Ai’, by the grace of Devī, he
 became a poet like Vālmīki. Looking at the forester
 Satyavrata said:
 <Poem>“Yāḥ paśyati na sa brūte
@@ -112550,7 +112550,7 @@ cowherd's family, and brought her to the sacrificial
 dais. With the blessings of the hermits and gods, Brahmā
 held her hand and acknowledged her as his wife.
 <div n="NI"/>Sāvitrī dressed well, adorned herself with ornaments and
-reached the sacrificial hall. She saw the marriage scene
+reached the sacrificial hall. She saw the {{marrige->marriage||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} scene
 and became furious. Everybody in the hall held their
 breath, thinking of the approaching danger. Trembling
 with anger Sāvitrī said “Lo; Brahmā, how is it that you
@@ -114378,7 +114378,7 @@ functions.
 (darkness). Many stories, with slight variations, are told
 in the various Purāṇas about the birth of Śiva. Some
 of the more important stories are summarised below.
-<div n="NI"/>(i) At the beginning of the Kalpa, while Brahmā was
+<div n="NI"/>(i) At the {{begining of the Kalpa->beginning of the Kalpa||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}, while Brahmā was
 meditating upon the birth of a son like himself, a child
 deep blue in colour, appeared on his lap, and the child
 began running about crying aloud. Brahmā asked the
@@ -118844,7 +118844,7 @@ of a crow and lived on excrements. Once the crow
 drank the water which fell on the steps while washing
 the feet of Viṣṇu. The crow obtained remission of all
 its sins. On the same day it was caught in the net of
-a forest man and died. Then a divine chariot drawn by
+a {{forestman->forest man||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} and died. Then a divine chariot drawn by
 swans came and took the crow to the world of Viṣṇu.
 <LEND>
 
@@ -120652,7 +120652,7 @@ he composed and sang the great poem ‘Śrī Kṛṣṇa
 [Page762-b+ 64]
 Vilāsa’. The poet was not able to complete the twelfth
 Sarga of Śrī Kṛṣṇa Vilāsa.
-<div n="NI"/>The sixty-sixth stanza was the last one he sang. Śrī
+<div n="NI"/>The {{sixtysixth->sixty-sixth||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} stanza was the last one he sang. Śrī
 Kṛṣṇa was showing Satyabhāmā, the various countries
 and describing the prominence of each, when they had
 reached the earth after obtaining the Pārijāta flowers
@@ -121836,7 +121836,7 @@ Vīrudhā. (Ādi Parva, Chapter 66, Verse 61).
 <div n="NI"/>2) {%Obstructed the passage of Hanūmān.%} To test whether
 Hanūmān, who jumped into Laṅkā to seek out Sītā,
 possessed power enough for the purpose, Devagandharvas
-beckoned Surasā to them and told her as follows: “You
+{{backoned->beckoned||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} Surasā to them and told her as follows: “You
 mother of nāgas, do please assume a terrible form like a
 big mountain and appear before Hanūmān and obstruct
 his passage. As soon as she heard the injunction, she
@@ -122268,7 +122268,7 @@ and Brahmā begot Marīci. Prajāpati Kaśyapa was
 born from Marīci. Several sons were born to Kaśyapa
 by Aditi the daughter of Dakṣa. They are known by
 the names Ādityas, Vasus, Rudras and so on. Of these,
-Ādityas are twelve in number. (Āditya means the son
+{{Ādityas are tewelve->Ādityas are twelve||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} in number. (Āditya means the son
 of Aditi). There is a difference of opinion as to who
 these twelve Ādityas are. According to Agni Purāṇa,
 Chapter 51, the twelve Ādityas are Varuṇa, Sūrya (the
@@ -122295,7 +122295,7 @@ this. The great wheel of time with three centres, five
 tyres and six spokes, is fixed on that indestructible year.
 It has seven horses, which are the seven Vedic metres,
 called by the names Gāyatrī, Bṛhatī, Uṣṇik, Jagatī,
-Tṛiṣṭubh, Anuṣṭubh and Paṅkti. Another axle used
+Tṛṣṭubh, Anuṣṭubh and Paṅkti. Another axle used
 for the chariot of the Sun is fortyfive thousand five
 hundred yojanas long. The length of each half of the
 Yoke is proportionate to the length of the axle. The
@@ -122308,7 +122308,7 @@ every month. In the month of Caitra, which is also
 called Madhumāsa, the seven officers of the month who
 travel daily in the chariot, are the Āditya Dhātā, the
 celestial maid Kratusthalā, the hermit Pulastya, the
-serpent Vāsuki, the Yakṣa Rathabhṛt, the giant Heti,
+serpent Vāsuki, the Yakṣa Rathabhṛt, the {{gaint Heti->giant Heti||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}},
 and the Gandharva Tumburu. In the month of
 Vaiśākha also called Mādhava, the Āditya Aryaman,
 the hermit Pulaha, the Yakṣa Rathaujas, the celestial
@@ -122970,7 +122970,7 @@ taught them to his son, hermit Śuka who was a man of
 abstinence and who was not born of womb. At this time
 Vyāsa had another disciple named Sūta. It is stated in
 Devī Bhāgavata, Skandha 9, that this Sūta who was a
-fellow disciple of Śuka, who had learned all the Purāṇas
+{{fellowdisciple->fellow disciple||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} of Śuka, who had learned all the Purāṇas
 directly from the teacher Vyāsa, and who was capable
 saying stories so convincingly, was the son of the her-
 mit Lomaharṣa.
@@ -123279,7 +123279,7 @@ pregnant.” Then she opened her stomach with a sharp
 stone, took out the foetus and placed it near a Banyan
 tree and ended her life in her husband's pyre. (Padma
 Purāṇa, Uttara Khaṇḍa, 135; Śivaśataka, 24-25). The
-child born from the foetus is the famous Pippalāda. (See
+child born from the foetus is the {{famcus->famous||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} Pippalāda. (See
 under Pirpalāda).
 <LEND>
 [Page776-a+ 64]
@@ -123361,7 +123361,7 @@ life. (Śānti Parva, Chapter 31; also see under Sṛñjaya)
 <L>7353<pc>776-a<k1>सुवर्णतीर्थ<k2>सुवर्णतीर्थ
 SUVARṆATĪRTHA¦. A very ancient holy spot in
 India. Before creation Mahāviṣṇu once did penance
-here to please Rudra who appeared before him and
+here to please {{Rudra whe->Rudra who||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} appeared before him and
 granted him boons. That is the great importance of
 the place. He who worships Śiva here will derive
 benefits equal to those of conducting an Aśvamedha
@@ -125755,7 +125755,7 @@ The twelfth tirumura is called Periyapurāṇa. Its author
 was Śekkizhār. He was called Arulmozhitteva also. He
 was the chief minister of Anapāyacola who ruled during
 the period 1063 to 1112 A.D. The theme of Periya-
-purāṇa is the life history of sixty-three Śaivasiddhas who
+purāṇa is the life history of {{sixtythree->sixty-three||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} Śaivasiddhas who
 were renowned as Nāyanārs and Aṭiyārs. It is in the
 sixth chapter of the second part of this book that they
 discuss Tirujñānasambandhar.
@@ -125798,7 +125798,7 @@ of Śiva of which only 312 are in use now.
 <L>7549<pc>790-b<k1>तीर्थ<k2>तीर्थ
 TĪRTHA¦. A holy place. Even from very ancient times
 the people of Bhārata believed in the sacredness of holy
-places and they considered a pilgrimage to holy places
+places and they considered a {{pilgirmage->pilgrimage||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} to holy places
 as a part and parcel of their life. Almost all the Purāṇas
 have praised the greatness of holy places.
 <div n="NI"/>It is not true that all those who visit holy places and
@@ -125965,7 +125965,7 @@ the father of Karandhama. (See under Vaṃśāvali).
 
 <L>7566<pc>791-a<k1>त्रैवलि<k2>त्रैवलि
 TRAIVALI¦ (TRAIBALI). A sage. He shone as a
-member in the court of Yudhiṣṭhira. (Śloka 13, Chapter
+{{membe->member||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} in the court of Yudhiṣṭhira. (Śloka 13, Chapter
 4, Sabhā Parva).
 <LEND>
 
@@ -126098,7 +126098,7 @@ Kings of Trigarta. The following are a few of them
 worth noticing:—
 <div n="NI"/>(i) The Pāṇḍavas passed through the country of
 Trigarta while they were wandering in the forests after
-the fire accident at the wax palace. (Śloka 2, Chapter
+the fire accident at the {{waxpalace->wax palace||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}. (Śloka 2, Chapter
 155, Ādi Parva).
 <div n="NI"/>(ii) Arjuna during his victory march to the north
 defeated the King of Trigarta. (Śloka 18, Chapter 27,
@@ -127861,7 +127861,7 @@ UDDAṆḌAŚĀSTRĪ¦. One of the eighteen and a half
 famous poets of Kerala. He was a Sanskrit poet. His
 native place was Lāṭapura on the bank of river Pālār
 in Toṇḍamaṇḍala in the Tamilnad. The name of his
-father was Śrī Kṛṣṇa and that of his mother was Raṅgā-
+father was Śrī Kṛṣṇa and that of his {{mothter->mother||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} was Raṅgā-
 devī. Poet Ulloor says that Śāstrī had another name
 Irugupanātha. He had a very good education. After
 having completed his education, he travelled through
@@ -129958,7 +129958,7 @@ friend blessed you because of mercy towards you, my
 disciple. You could bring back the ear-rings also be-
 cause of Indra's blessings.”
 <div n="NI"/>Then the guru blessed Uttaṅka and the latter took
-leave of him. (M.B. Ādi Parva, Chapter 3).
+{{leave of thim->leave of him||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}. (M.B. Ādi Parva, Chapter 3).
 <div n="NI"/>3) {%Uttaṅka and Janamejaya's serpent yajña.%} Uttaṅka,
 determined on taking vengeance on Takṣaka, went
 away directly from the āśrama to Hastināpura, where
@@ -130320,7 +130320,7 @@ hermit.
 <div n="NI"/>Not much is known about Vāgbhaṭa. He was a scholar
 in rhetorical science. There are certain stories about
 his writing the medical books. It was a period when the
-Muslims had beaten down the Brahmins. They had
+{{muslims had->Muslims had||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} beaten down the Brahmins. They had
 taken away the medical science also from them. The
 Brahmins considered this to be a disgrace to them. They
 decided to select an intelligent boy and send him to a
@@ -130605,7 +130605,7 @@ rat got deliverance from all its sins.
 came with ropes. Instantly the messengers of Viṣṇu
 also came on Garuḍa. Yama's men got afraid of
 [Page819-b+ 64]
-Viṣṇu's messengers and humbly asked them: “For
+Viṣṇu's messengers and humbly {{aksed->asked||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} them: “For
 what goodness of him are you taking this great sinner
 to Vaikuṇṭha?” They replied: “He had blazed a lamp
 before the presence of Viṣṇu. That act has earned for
@@ -130761,7 +130761,7 @@ other weapons. This sacrifice could be performed in a
 cavity for kindling fire on the floor besmeared with
 cowdung and mud. It should not be done in an
 ordinary oven meant for cooking, in iron oven, in
-earthenware or on ordinary floor. As all the deities
+{{earthernware->earthenware||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} or on ordinary floor. As all the deities
 are having faces of fire, the sacrificial fire should not be
 kindled by fanning the flame with hand, winnow, hide
 of black antelope or cloth. By fanning the flame with
@@ -131120,7 +131120,7 @@ them for a long time, as a result of which a son was
 born to him. Indra decided to lessen the superior
 power of these hermits. Once the son of the King, who
 was a mere boy, was playing in the forest. At the in-
-struction of Indra, the thunderbolt took the form of a
+struction of Indra, the {{thunderbold took the->thunderbolt took the||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} form of a
 tiger and went to the forest and killed the boy. Sṛñjaya
 became very sad. Nārada and Parvata brought the boy
 to lite again and gave him to the King. (M.B. Śānti
@@ -131499,7 +131499,7 @@ veins, stones in its nails, Brahmā in its intelligence,
 hermits, devas etc. in its life-breaths. Thus the figure
 was seen by Mahābali. Vāmana had trodden on the
 whole of the earth, which was completely under the
-control of Mahābali, with one foot, filled the whole of
+{{cont ol of Mahābali->control of Mahābali||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}, with one foot, filled the whole of
 the sky with his large body and the four points were filled
 with his hands. The second step was put on Maharloka,
 Janaloka and Tapoloka (three worlds). No spot was
@@ -131936,7 +131936,7 @@ as the two asuras Hiraṇyākṣa and Hiraṇyakaśipu and
 were born from Prajāpati Kaśyapa by his wife Diti.
 <div n="NI"/>Even their birth itself was inauspicious. Once, while
 Kaśyapa was carrying on evening worship, his wife was
-filled with libido. She embraced Kaśyapa. Because she
+filled with {{libid->libido||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}. She embraced Kaśyapa. Because she
 got pregnancy in an inauspicious moment, two asura
 sons were born. At the time of their birth darkness
 spread over the whole of the world, and some ill omens
@@ -132396,7 +132396,7 @@ ance of each part of her body the queen ought to have
 a mole on her loin. Vararuci put that mole in the
 picture. When Vararuci had gone the king entered the
 [Page830-a+ 65]
-room and saw the mole in the picture. The king asked his
+room and saw the mole in the picture. {{The kingasked his->The king asked his||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}
 servant, who that person was who had put that mole in
 the picture. He replied that it was Vararuci. The king
 thought that Vararuci had nocturnal connections with
@@ -133298,7 +133298,7 @@ taken place in the second and third births.
 <div n="NI"/>Stories connected with the life of Vasiṣṭha are given
 below:
 <div n="NI"/>2) {%Vasiṣṭha and Viśvāmitra.%} Vasiṣṭha and Viśvāmitra
-were two hermits who quarrelled with each other through-
+were {{two herm its who->two hermits who||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} quarrelled with each other through-
 out their lives. The quarrel between Vasiṣṭha a
 Brahmin hermit and Viśvāmitra a royal hermit, is
 given below:
@@ -133814,7 +133814,7 @@ and formed into a serpent group. (M.B. Ādi Parva,
 Chapters 37 and 48)
 <div n="NI"/>3) {%The length of Vāsuki.%} The Devas and the asuras
 decided to get Amṛta (Ambrosia—the celestial honey of
-immortality) by churning the sea of milk. The Devas
+{{immortalily->immortality||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}) by churning the sea of milk. The Devas
 went to bring Mandara-mountain, to be used as the
 churning rod. Their attempt was futile. The asuras
 made a trial with the same result. The Bhūtagaṇas
@@ -134511,7 +134511,7 @@ as Brāhmaṇas. Dvaipāyana and other hermits have
 stated the number of granthas (verses) in Ṛgveda. It
 is said that there are one thousand nine hundred and
 ninety nine mantras in Yajurveda. There are one
-thousand eighty-six branches also. The branches in
+thousand {{eightysix->eighty-six||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} branches also. The branches in
 Yajus are known by the names Kāṇvī, Mādhyandinī,
 Kaṭhī, Madhyakaṭhī, Maitrāyaṇī, Taittirīya, Vaiśam-
 pāyanikā and so on.
@@ -134592,7 +134592,7 @@ sidered to be beginningless and endless. The hermits
 are considered to be seers of the spells. It is mentioned
 “Mantradraṣṭāraḥ na tu Kartāraḥ”. (They are seers
 of Mantra, not makers). In the opinion of one party,
-according to this maxim, it is not necessary to search
+according to this maxim, it is not {{necessarry->necessary||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} to search
 [Page843-b+ 64]
 for the creators or the period of creation, of mantras.
 They hold that only the Sūtras (thread, clue, guide,
@@ -135125,7 +135125,7 @@ Skandha 6).
 <L>8227<pc>846-a<k1>विभिन्दु<k2>विभिन्दु
 VIBHINDU¦. A king who was very liberal. It is mentioned
 in Ṛgveda, Maṇḍala 8, that this king had given Medhā-
-tithi a gift of forty-six thousand cows.
+tithi a gift of {{fortysix->forty-six||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} thousand cows.
 <LEND>
 
 <L>8228<pc>846-a<k1>विभीषण<k2>विभीषण<h>I
@@ -135577,7 +135577,7 @@ Pāṇḍavas were not dead.
 at the Svayaṃvara (marriage) of Pāñcālī. Bhīṣma and
 Droṇa proposed that the Pāṇḍavas should be brought
 back and be given half of the kingdom. Vidura, by his
-arugments convinced Dhṛtarāṣṭra that the proposal of
+{{arugments->arguments||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} convinced Dhṛtarāṣṭra that the proposal of
 Bhīṣma and Droṇa was correct. Dhṛtarāṣṭra asked
 Vidura to bring the Pāṇḍavas back. Vidura went to
 the city of Drupada and brought the Pāṇḍavas back
@@ -138344,7 +138344,7 @@ fifteenth was that of Vāmana, the sixteenth that of
 Paraśurāma, the seventeenth, that of Vyāsa, the eight-
 eenth, that of Śrī Rāma and the nineteenth was that of
 Rāma and the twentieth that of Kṛṣṇa in the dynasty of
-Vṛṣṇi. The twenty-first was as Buddha in the beginning
+Vṛṣṇi. The {{twentyfirst->twenty-first||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} was as Buddha in the beginning
 of the age of Kali. The twenty second incarnation was
 in the name of Kalki as the son of the Brahmin Viṣṇu-
 yaśas. Each incarnation is explained in places where
@@ -139683,7 +139683,7 @@ ality. This was unpalatable to Viśvāmitra, who asked
 Vasiṣṭha. “What excellence have you, more than I?”
 Vasiṣṭha replied. ‘Have you not heard about Hariś-
 candra, the King of the Solar dynasty? It is the noblest
-dynasty in the world. The family priesthood of this
+dynasty in the world. The {{familypriesthood->family priesthood||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} of this
 dynasty also is laudable. My disciple Hariścandra of
 that royal family has recently performed the sacrifice of
 Rājasūya. I was the Supreme priest of the function.
@@ -140854,7 +140854,7 @@ performed as ordained in the Vedas. The rites are given
 below:
 <div n="NI"/>As the first item of the consecration ceremony of a tree,
 besmear it with all kinds of medicinal herbs, and adorn
-it with flour and flower garlands and make it wear good
+it with flour and {{flowergarlands->flower garlands||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} and make it wear good
 clothes. Then make on it perforations for the ears with
 golden needle, and anoint ointment for eyes with golden
 wire. Place on the dais prepared at the foot of each
@@ -140887,7 +140887,7 @@ VṚKṢĀYURVEDA¦. The name Vṛkṣāyurveda is used for
 the conventional rules about planting trees near dwel-
 ling places. According to Vṛkṣāyurveda it is good to
 plant Itti (wave-leafed fig-tree) on the North side of
-the house. Ficus Indica (banyan) should be planted on
+the house. Ficus Indica (banyan) should be {{plantd->planted||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} on
 the east. Mango tree on the south and Ficus Religiosa
 (banyan) on the west of the house. Thorny trees should
 grow up by themselves on the south side of the house.
@@ -141066,8 +141066,8 @@ said. “O, King I am sent here by Seduka. I
 begged as he had instructed.”
 <div n="NI"/>The King said. “This evening I shall give you all the
 tax-collection of this day. You who have been whipped
-ought not to be sent emptyhanded.” Accordingly the
-whole of the tax collection of that day was given to the
+ought not to be sent {{emptyhanded->empty-handed||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}}.” Accordingly the
+{{whole of the taxcollection->whole of the tax collection||20210319|AnnaRybakovaT|https://github.com/sanskrit-lexicon/csl-orig/issues/468|}} of that day was given to the
 Brahmin. (M.B. Vana Parva, Chapter 196).
 <div n="NI"/>2) {%Other details.%}
 <div n="NI"/>(i) It is mentioned in Mahābhārata, Sabhā Parva,

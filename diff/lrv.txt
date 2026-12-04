@@ -1,0 +1,8 @@
+5654c5654
+< {#anuvftti#}¦ {%f.%} 1. Pleasing another by acting conformably to his will, {#kAntAnuvftticAturyamapyasti BavataH#} <ls>M.M.</ls>ix.; 2. application or bearing of a preceding rule or its part on a following one; 3. repetition, e.g. {#varRAnAmanuvfttiranuprAsaH#} ‘{{{#a0#} is a repetition->{#anuprAsa#} is a repetition||20251210|Scott Rhodes|https://github.com/sanskrit-lexicon/csl-corrections/issues/101|}} of letters.’
+---
+> {#anuvftti#}¦ {%f.%} 1. Pleasing another by acting conformably to his will, {#kAntAnuvftticAturyamapyasti BavataH#} <ls>M.M.</ls>ix.; 2. application or bearing of a preceding rule or its part on a following one; 3. repetition, e.g. {#varRAnAmanuvfttiranuprAsaH#} ‘{{{#a०#} is a repetition->{#anuprAsa#} is a repetition||20251210|Scott Rhodes|https://github.com/sanskrit-lexicon/csl-corrections/issues/101|}} of letters.’
+8831c8831
+< {#aprastAvika#}¦ {%a. (f. {#kI#})%} Not belonging to the subject matter, irrelevant {#aprastAvikI#} (v.l. for {#aprA0#}) {#mahatyezA kaTA#} <ls>M.M.</ls>ii.
+---
+> {#aprastAvika#}¦ {%a. (f. {#kI#})%} Not belonging to the subject matter, irrelevant {#aprastAvikI#} (v.l. for {#aprA०#}) {#mahatyezA kaTA#} <ls>M.M.</ls>ii.

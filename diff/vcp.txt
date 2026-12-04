@@ -1,0 +1,8 @@
+65980c65980
+< tatra prAgananavAऩ vAyuH prARonAsAgrasTAnavarttI . a-
+---
+> tatra prAgananavAn0 vAyuH prARonAsAgrasTAnavarttI . a-
+249293c249293
+< Bavanti tadyaTA tftIyadaSamasTAn grahAऩ rASIn vA
+---
+> Bavanti tadyaTA tftIyadaSamasTAn grahAn0 rASIn vA
