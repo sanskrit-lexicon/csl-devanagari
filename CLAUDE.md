@@ -1,10 +1,49 @@
 # CLAUDE.md
 
+_Created: 15-05-2026 · Last updated: 14-11-2026 (YE4 truth refresh: gated csl-orig carry path documented, CI workflow named, unit tests re-run 32 OK)_
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Project Overview
 
-**csl-devanagari** is a Sanskrit Lexicon **converter** repository — part of the Cologne Digital Sanskrit Lexicon (CDSL) infrastructure.
+**csl-devanagari** is a Sanskrit Lexicon **converter** repository — part of the Cologne Digital Sanskrit Lexicon (CDSL) infrastructure. Purpose: a Devanagari mirror of every [csl-orig](https://github.com/sanskrit-lexicon/csl-orig) SLP1 source so a proofreader can check a correction in native script.
+
+## How to run
+
+Needs [indic-transliteration](https://pypi.org/project/indic-transliteration/) and a sibling [csl-orig](https://github.com/sanskrit-lexicon/csl-orig) clone (the round-trip `diff` step reads `../../csl-orig/v02/<dict>/<dict>.txt`).
+
+One dictionary:
+
+```bash
+cd scripts
+bash redo.sh mw
+```
+
+All dictionaries:
+
+```bash
+cd scripts
+bash redo_all.sh
+```
+
+`redo_all.sh` stops if `../../csl-orig` is missing or `git pull --ff-only origin main` fails there (see README).
+
+Converter unit tests (from repo root):
+
+```bash
+python -m unittest discover -s scripts -p "test*.py"
+python -m py_compile scripts/to_devanagari.py scripts/to_slp1.py
+```
+
+Direct converter (same as `redo.sh` first step): `python3 scripts/to_devanagari.py mw`. Reverse: `python3 scripts/to_slp1.py mw`.
+
+CI ([unit-tests.yml](https://github.com/sanskrit-lexicon/csl-devanagari/blob/main/.github/workflows/unit-tests.yml)) runs the same unittest discovery plus `py_compile scripts/*.py` on Python 3.11 with pinned `indic-transliteration==2.3.82`; re-ran green locally — 32 tests OK (14-11-2026).
+
+## Local git hooks
+
+This clone wires `git config core.hooksPath .githooks` (hook exec bit is load-bearing — #69):
+- `pre-commit` — shared-main-tree guard: refuses commits made directly in the canonical main-tree checkout; work from a git worktree. Escape hatch: `ALLOW_MAIN_TREE_COMMIT=1 git commit`.
+- `pre-push` — stale-base silent-revert block, CRLF-in-blob gate, CHANGELOG `[Unreleased]` queue + conflict-marker gate; runs `scripts/pre_push_stale_base_check.py`. Escape hatch: `ALLOW_STALE_BASE_PUSH=1 git push`.
 
 ## Repo Category
 
@@ -12,35 +51,44 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## GitHub Issue Conventions
 
-This repository uses the **Cologne tooling-repo taxonomy**. All issues must have:
-- **Exactly one type label** (9 options)
-- **Exactly one severity label** (4 levels)
-- **One milestone** (5 options)
+This repository uses the **Cologne tooling-repo taxonomy**.
 
-### Type Labels
-- `bug` — Code defect (wrong output, broken contract)
-- `feature` — Net-new capability
-- `enhancement` — Improvement to existing capability
-- `performance` — Speed, memory, throughput optimization
-- `tech-debt` — Refactoring, cleanup, dependency updates
-- `security` — CVE, auth issue, credential exposure
-- `documentation` — Prose docs, API docs, comments
-- `infrastructure` — CI/CD, deploy, data pipelines, build tooling
-- `question` — Research, proposals, open discussions
+### Labels and milestones
 
-### Severity Labels
-- `trivial` — Cosmetic, < 1 hour
-- `minor` — Single function/component
-- `major` — Multiple files, design decision
-- `critical` — Blocks users, data loss/security CVE
-
-### Milestones
-- **API Stability** — performance, security, regressions
-- **User Experience** — bugs, features, enhancements
-- **Data Quality** — data-pipeline issues, integrity
-- **Developer Experience** — tech-debt, infrastructure, docs
-- **Community** — questions, proposals, discussions
+All issues carry exactly one type label (9 options), one severity label
+(4 levels), and one milestone (5 options). The canonical definitions live in
+the [tooling runbook](https://github.com/sanskrit-lexicon/csl-observatory/blob/main/runbook/cologne-tooling-runbook.md)
+and are applied mechanically by
+[`/cologne-tooling-runbook`](https://github.com/gasyoun/claude-config/blob/main/commands/cologne-tooling-runbook.md)
+— do not recopy the label tables into this file.
 
 ## Cross-Repo Coordination
 
 The org-level project [Tooling Roadmap](https://github.com/orgs/sanskrit-lexicon/projects/9) tracks tool work across all repositories.
+
+Recent state (09-10-2026): shared-tree guard hooks `.githooks/pre-commit` +
+`pre-push` carry exec bits (fix #69); `CODEOWNERS` defaults to @gasyoun
+(#68); the root `AGENTS.md` is regenerated weekly from Uprava
+`context_facts.yaml` by the agentsctx twin loop — edit the generator, not the
+generated block.
+
+## Memory store
+
+This repo keeps a committed memory store at [`.claude/projects/csl-devanagari/memory/`](https://github.com/sanskrit-lexicon/csl-devanagari/tree/main/.claude/projects/csl-devanagari/memory) per the org Memory-routing rule ([`/danger-memory`](https://github.com/gasyoun/claude-config/blob/main/commands/danger-memory.md)) — write dangerous/durable facts there and index each in its `MEMORY.md` (H4547).
+
+## Operational hazard notes
+
+Destructive-risk facts for this repo (do-not-rerun scripts, decoys, traps) are
+registered centrally in an org-private hub
+([Uprava DANGER_FACTS.md](https://github.com/gasyoun/Uprava/blob/main/DANGER_FACTS.md),
+org members only); the public-safe subset is mirrored in the generated block of
+[AGENTS.md](https://github.com/sanskrit-lexicon/csl-devanagari/blob/main/AGENTS.md). Check them
+before running anything that writes.
+
+## What not to touch
+
+- Do **not** hand-edit `v02/<dict>/<dict>.txt` — those files are generated by `scripts/to_devanagari.py` from csl-orig SLP1. Regenerate via `redo.sh`, then review `diff/<dict>.txt`.
+- `slp1/` is an untracked intermediate for the round-trip; do not commit it.
+- Do **not** commit or PR into [csl-orig](https://github.com/sanskrit-lexicon/csl-orig) from here. Source corrections go through the queued monthly batch-PR path. The single sanctioned write-back is the carry gate [scripts/carry_changes_to_cslorig.sh](https://github.com/sanskrit-lexicon/csl-devanagari/blob/main/scripts/carry_changes_to_cslorig.sh) (bughunt 26-10-2026, #82): only with `ALLOW_CARRY=1`, a CLEAN csl-orig at `origin/main`, every `diff/<dict>.txt` empty, and a non-stale mirror — preview with `--dry-run`, never bypass the gates.
+
+_Dr. Mārcis Gasūns_

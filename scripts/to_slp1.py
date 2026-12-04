@@ -12,6 +12,22 @@ import os
 import re
 from indic_transliteration import sanscript
 
+XML_TAG_RE = re.compile(r'(<[^<>]*>)')
+
+
+def transliterate_text_preserving_xml_tags(text, outputTranslit):
+    """Transliterate text nodes while preserving XML-like tags."""
+    parts = XML_TAG_RE.split(text)
+    result = []
+    for part in parts:
+        if not part:
+            continue
+        if XML_TAG_RE.fullmatch(part):
+            result.append(part)
+        else:
+            result.append(sanscript.transliterate(part, 'devanagari', outputTranslit))
+    return ''.join(result)
+
 
 def convert_metaline(dictcode):
     """Convert metaline k1 and k2 to SLP1."""
@@ -27,7 +43,7 @@ def convert_metaline(dictcode):
         # If metaline,
         if lin.startswith('<L>'):
             # Convert to slp1
-            result.append(sanscript.transliterate(lin, 'devanagari', 'slp1_accented'))
+            result.append(transliterate_text_preserving_xml_tags(lin, 'slp1_accented'))
         else:
             # If not metaline, keep it as it is.
             result.append(lin)
@@ -49,15 +65,19 @@ def convert_to_slp1(data):
         # If change required,
         else:
             # Convert to SLP1.
-            result.append(sanscript.transliterate(lin, 'devanagari', 'slp1_accented'))
+            result.append(transliterate_text_preserving_xml_tags(lin, 'slp1_accented'))
     # Return the result
     return '\n'.join(result)
 
 
 def convert_partially_to_slp1(startMark, endMark, outputTranslit, data):
     """Convert to SLP1 based on startMark, endMark."""
-    # Preprare regex.
-    reg = startMark + '.*?' + endMark
+    # Prepare regex. The marks are DATA, not patterns: escape them exactly as the
+    # forward converter does (bughunt 26-10-2026 finding 5) — today's `<s>`/`{#`
+    # are regex-inert, a mark carrying + ( ) \ or { would silently mis-split.
+    start_re = re.escape(startMark)
+    end_re = re.escape(endMark)
+    reg = start_re + '.*?' + end_re
     # Split
     splt = re.split(r'(' + reg + ')', data)
     result = []
@@ -68,10 +88,10 @@ def convert_partially_to_slp1(startMark, endMark, outputTranslit, data):
             result.append(splt[i])
         # If odd,
         else:
-            textToConvert = re.sub('^' + startMark, '', splt[i])
-            textToConvert = re.sub(endMark + '$', '', textToConvert)
+            textToConvert = re.sub('^' + start_re, '', splt[i])
+            textToConvert = re.sub(end_re + '$', '', textToConvert)
             # Transliterate to SLP1
-            result.append(startMark + sanscript.transliterate(textToConvert, 'devanagari', outputTranslit) + endMark)
+            result.append(startMark + transliterate_text_preserving_xml_tags(textToConvert, outputTranslit) + endMark)
     # Return output
     return ''.join(result)
 
